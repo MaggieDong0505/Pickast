@@ -551,25 +551,6 @@
     "updatedAt": "2026-11-14T09:23:09.243023+08:00"
   },
   {
-    "title": "DatingApp能高效找到伴侣吗？",
-    "domainTag": "亲密关系",
-    "consensus": [
-      {
-        "podcast": "富女之友",
-        "point": "Dating App是效率工具，帮人提前完成关系筛选",
-        "episodeId": "6aed58915b7c4709bfe1ea0a"
-      },
-      {
-        "podcast": "思文，败类",
-        "point": "AI聊天无法取代线下真实社交和具体朋友的力量",
-        "episodeId": "6af04a865b7c4709bfe2dcff"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-14T09:23:09.243023+08:00",
-    "updatedAt": "2026-11-14T09:23:09.243023+08:00"
-  },
-  {
     "title": "回小城市是退路还是另一种选择？",
     "domainTag": "城市与职业",
     "consensus": [
@@ -587,43 +568,5 @@
     "divergence": [],
     "createdAt": "2026-11-14T09:23:09.243023+08:00",
     "updatedAt": "2026-11-14T09:23:09.243023+08:00"
-  },
-  {
-    "title": "审美是可以被训练出来的吗？",
-    "domainTag": "审美与创作",
-    "consensus": [
-      {
-        "podcast": "诗梳风",
-        "point": "审美是索引不是目录，先问感受再看数据",
-        "episodeId": "6af3f97d14d01a26f8a82bd0"
-      },
-      {
-        "podcast": "AI产品黄叔",
-        "point": "opus让人变成导演，工具降低创作门槛",
-        "episodeId": "6af674093caef3b52f550134"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-14T09:23:09.243023+08:00",
-    "updatedAt": "2026-11-14T09:23:09.243023+08:00"
-  },
-  {
-    "title": "Anthropic两万亿美元估值贵不贵？",
-    "domainTag": "AI投资",
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "需求真实但高估值可能面临调整",
-        "episodeId": "03e51cc1-020d-4c30-8c07-8f8614b46e7f"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "算力采购承诺8000亿仍嫌保守",
-        "episodeId": "6aeec21d5b7c4709bfe262c0"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-13T09:45:12.350570+08:00",
-    "updatedAt": "2026-11-13T09:45:12.350570+08:00"
   }
 ]

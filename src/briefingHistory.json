@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
+    "generatedAt": "2026-11-29T09:56:43.669662+08:00",
+    "fingerprint": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589"
+  },
+  {
+    "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
+    "generatedAt": "2026-11-29T09:56:43.669662+08:00",
+    "fingerprint": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
+  },
+  {
     "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
     "podcastName": "What's Next｜科技早知道",
     "episodeTitle": "极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
@@ -194,19 +208,5 @@
     "episodeTitle": "#826. Acquired｜英伟达三部曲1993-2023（重制版）",
     "generatedAt": "2026-11-14T09:23:09.243023+08:00",
     "fingerprint": "6af709703caef3b52f55513c"
-  },
-  {
-    "episodeId": "6af4bcc53caef3b52f546272",
-    "podcastName": "搞钱女孩",
-    "episodeTitle": "色阿：做公益展年亏百万，做小卡牌热卖千万，性教育原来可以有趣又赚钱！",
-    "generatedAt": "2026-11-14T09:23:09.243023+08:00",
-    "fingerprint": "6af4bcc53caef3b52f546272"
-  },
-  {
-    "episodeId": "6af7056e3caef3b52f554f96",
-    "podcastName": "颜如玉|医美 A to Z",
-    "episodeTitle": "EP42｜眼周抗衰怎么做（下）：泪沟到底要不要填？黄金微针、胶原和眼霜怎么选？",
-    "generatedAt": "2026-11-14T09:23:09.243023+08:00",
-    "fingerprint": "6af7056e3caef3b52f554f96"
   }
 ]
