@@ -1,5 +1,72 @@
 [
   {
+    "title": "AI应用下半场，Coding之后谁能真正",
+    "domainTag": "AI应用与商业化",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Personal Agent与AI for Science可",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "通用大模型未根本改变量化，垂直领域反馈闭环才是关键",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-11-30T10:35:12.719938+08:00",
+    "updatedAt": "2026-11-30T10:35:12.719938+08:00"
+  },
+  {
+    "title": "AI证明数学难题，没有人类理解的证明算数",
+    "domainTag": "AI与数学知识论",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Lean代码通过核验，但人类尚未理解论证是否算证明存争议",
+        "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI可提出假设执行实验，但科学突破能否靠搜索试错仍有争议",
+        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-11-30T10:35:12.719938+08:00",
+    "updatedAt": "2026-11-30T10:35:12.719938+08:00"
+  },
+  {
+    "title": "量化交易公司算不算AI实验室？",
+    "domainTag": "AI与金融量化",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "量化公司囤算力抢人才，与AI Lab界限正在消失",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "头部模型公司用AI加速自身研发，形成研发闭环",
+        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "量化公司算力开支巨大，与AI Lab抢同一批芯片和人才",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI研发进入算力军备竞赛，资源分配决定竞争格局",
+        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-11-23T09:30:36.477828+08:00",
+    "updatedAt": "2026-11-30T10:35:12.719938+08:00"
+  },
+  {
     "title": "AI参与科研，人类科学家的品味能被学会吗",
     "domainTag": "AI与科研范式",
     "consensus": [
@@ -107,25 +174,6 @@
         "podcast": "What's Next｜科技早知道",
         "point": "开发门槛降低致产品同质化，识别真实需求更关键",
         "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-23T09:30:36.477828+08:00",
-    "updatedAt": "2026-11-23T09:30:36.477828+08:00"
-  },
-  {
-    "title": "量化交易公司算不算AI实验室？",
-    "domainTag": "AI与金融量化",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "量化公司囤算力抢人才，与AI Lab界限正在消失",
-        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "头部模型公司用AI加速自身研发，形成研发闭环",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
       }
     ],
     "divergence": [],

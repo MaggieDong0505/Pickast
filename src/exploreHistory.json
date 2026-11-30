@@ -1,5 +1,102 @@
 [
   {
+    "generatedAt": "2026-11-30T10:35:12.719938+08:00",
+    "title": "量化交易公司算不算AI实验室？",
+    "domainTag": "AI与金融量化",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "bc105fa7-23de-4c70-a338-6d70daf9aed1",
+      "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "量化公司囤算力抢人才，与AI Lab界限正在消失",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "头部模型公司用AI加速自身研发，形成研发闭环",
+        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "量化公司算力开支巨大，与AI Lab抢同一批芯片和人才",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI研发进入算力军备竞赛，资源分配决定竞争格局",
+        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:deebc1c39e2fa2b01553d48a43a07c4f9ae76cb8c6aafa0eda1456def96221bd",
+    "createdAt": "2026-11-23T09:30:36.477828+08:00",
+    "updatedAt": "2026-11-30T10:35:12.719938+08:00"
+  },
+  {
+    "generatedAt": "2026-11-30T10:35:12.719938+08:00",
+    "title": "AI证明数学难题，没有人类理解的证明算数",
+    "domainTag": "AI与数学知识论",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+      "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Lean代码通过核验，但人类尚未理解论证是否算证明存争议",
+        "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI可提出假设执行实验，但科学突破能否靠搜索试错仍有争议",
+        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:62fc07898a87c534ba5df3ca43c882733bba4e15489c02c24c3fe2f0e9763986",
+    "createdAt": "2026-11-30T10:35:12.719938+08:00",
+    "updatedAt": "2026-11-30T10:35:12.719938+08:00"
+  },
+  {
+    "generatedAt": "2026-11-30T10:35:12.719938+08:00",
+    "title": "AI应用下半场，Coding之后谁能真正",
+    "domainTag": "AI应用与商业化",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "a2f80cf4-a36c-4650-9801-56e2049fdc08",
+      "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+    ],
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Personal Agent与AI for Science可",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "通用大模型未根本改变量化，垂直领域反馈闭环才是关键",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:8892cf5f061c22724f9fc133fb99e78142cf5737599fdd4dff106bc4d6ab2bec",
+    "createdAt": "2026-11-30T10:35:12.719938+08:00",
+    "updatedAt": "2026-11-30T10:35:12.719938+08:00"
+  },
+  {
     "generatedAt": "2026-11-28T11:11:41.023732+08:00",
     "title": "AI基建的万亿投入，钱能赚回来吗？",
     "domainTag": "AI投资与回报",
@@ -143,35 +240,6 @@
     "fingerprint": "v1:1cde2d87f26263bc3189a0c45f1444e4b89897716661250577806b445500df3c",
     "createdAt": "2026-11-25T12:03:46.856886+08:00",
     "updatedAt": "2026-11-25T12:03:46.856886+08:00"
-  },
-  {
-    "generatedAt": "2026-11-23T09:30:36.477828+08:00",
-    "title": "量化交易公司算不算AI实验室？",
-    "domainTag": "AI与金融量化",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "bc105fa7-23de-4c70-a338-6d70daf9aed1",
-      "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-    ],
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "量化公司囤算力抢人才，与AI Lab界限正在消失",
-        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "头部模型公司用AI加速自身研发，形成研发闭环",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:deebc1c39e2fa2b01553d48a43a07c4f9ae76cb8c6aafa0eda1456def96221bd",
-    "createdAt": "2026-11-23T09:30:36.477828+08:00",
-    "updatedAt": "2026-11-23T09:30:36.477828+08:00"
   },
   {
     "generatedAt": "2026-11-23T09:30:36.477828+08:00",
@@ -810,63 +878,5 @@
     "fingerprint": "v1:b745837564e431db99af6975e167adc7761ccdaf4701d28dd7708234fece0e12",
     "createdAt": "2026-11-15T08:56:35.069664+08:00",
     "updatedAt": "2026-11-15T08:56:35.069664+08:00"
-  },
-  {
-    "generatedAt": "2026-11-14T09:23:09.243023+08:00",
-    "title": "AI创业该追风口还是守本行？",
-    "domainTag": "AI创业",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6aed718c5b7c4709bfe1f7c7",
-      "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-    ],
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "创业者要判断机会是否真正属于自己，而非追逐热门赛道",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "融太多钱会让人误以为已经做成，实际却没有",
-        "episodeId": "6aed718c5b7c4709bfe1f7c7"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:88d43e1ccd54164fe58ab17f6c96c0ae9fbad8172d0be9af86fa89292799bb17",
-    "createdAt": "2026-11-14T09:23:09.243023+08:00",
-    "updatedAt": "2026-11-14T09:23:09.243023+08:00"
-  },
-  {
-    "generatedAt": "2026-11-14T09:23:09.243023+08:00",
-    "title": "回小城市是退路还是另一种选择？",
-    "domainTag": "城市与职业",
-    "podcasts": [
-      "整点亮话",
-      "时雨集"
-    ],
-    "episodeIds": [
-      "6ae35dba97726cd46759d267",
-      "6af1b8a9b4a4e20202f73529"
-    ],
-    "consensus": [
-      {
-        "podcast": "整点亮话",
-        "point": "城市选择首先是生活方式选择，不是好坏辩论",
-        "episodeId": "6ae35dba97726cd46759d267"
-      },
-      {
-        "podcast": "时雨集",
-        "point": "旅行和居住没有高低之分，关键看个人想要什么",
-        "episodeId": "6af1b8a9b4a4e20202f73529"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:06b9d7d00b9199741278b4d64ab64323ba138a0b6572a6c24ad6be2cbbe43524",
-    "createdAt": "2026-11-14T09:23:09.243023+08:00",
-    "updatedAt": "2026-11-14T09:23:09.243023+08:00"
   }
 ]
