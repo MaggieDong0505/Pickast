@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
+    "generatedAt": "2026-12-01T17:48:41.109335+08:00",
+    "fingerprint": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+  },
+  {
+    "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？",
+    "generatedAt": "2026-12-01T17:48:41.109335+08:00",
+    "fingerprint": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
+  },
+  {
     "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
     "podcastName": "硅谷101",
     "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
@@ -194,19 +208,5 @@
     "episodeTitle": "黄仁勋突然告别英伟达，「科技界摇滚明星」离职影响几何？",
     "generatedAt": "2026-11-16T08:54:44.602722+08:00",
     "fingerprint": "6af9aca7fe62f8f52c4b88f1"
-  },
-  {
-    "episodeId": "6af6c7153caef3b52f553332",
-    "podcastName": "跨域请求",
-    "episodeTitle": "22.🌉重生之我在硅谷被AI催着干活｜对话Harvey初创成员Joey",
-    "generatedAt": "2026-11-15T08:56:35.069664+08:00",
-    "fingerprint": "6af6c7153caef3b52f553332"
-  },
-  {
-    "episodeId": "e1df9736-9c99-5ca8-b170-6b44d92b345f",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP71: 弗洛伊德：一仆侍三主的受气包，夹在禽兽本我与道德大棒之间的打工人自我",
-    "generatedAt": "2026-11-15T08:56:35.069664+08:00",
-    "fingerprint": "e1df9736-9c99-5ca8-b170-6b44d92b345f"
   }
 ]
