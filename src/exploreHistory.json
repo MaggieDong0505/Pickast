@@ -1,5 +1,63 @@
 [
   {
+    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
+    "title": "Agent要替人办事，数据平台得先变成什",
+    "domainTag": "AI基础设施与数据",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+      "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Agent需要多模态数据、上下文记忆和跨系统整合，数据库厂商",
+        "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Personal Agent要持续在线、理解个人偏好，前提是",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:dc5376fd84386cd88bf5437205bd2b3d8e853b0e140c697c68b71765e45b4186",
+    "createdAt": "2026-12-03T00:41:34.863761+08:00",
+    "updatedAt": "2026-12-03T00:41:34.863761+08:00"
+  },
+  {
+    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
+    "title": "算力抢人大战，华尔街和硅谷的界限还在吗？",
+    "domainTag": "AI人才与产业边界",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+      "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "量化公司囤算力、抢人才、投资AI实验室，华尔街和硅谷在抢同一",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "算力与数据构成约束，训练和推理成本下降会改变对资源稀缺的判断",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:7d352d520158628afd7c8a85297068d94da9b79860009fbd19f247c9a312df8d",
+    "createdAt": "2026-12-03T00:41:34.863761+08:00",
+    "updatedAt": "2026-12-03T00:41:34.863761+08:00"
+  },
+  {
     "generatedAt": "2026-11-30T10:35:12.719938+08:00",
     "title": "量化交易公司算不算AI实验室？",
     "domainTag": "AI与金融量化",
@@ -818,64 +876,6 @@
     ],
     "divergence": [],
     "fingerprint": "v1:6446770b2eb2a96e8630a11b125a5779d9026f250e2131cffd985bdde8cde250",
-    "createdAt": "2026-11-15T08:56:35.069664+08:00",
-    "updatedAt": "2026-11-15T08:56:35.069664+08:00"
-  },
-  {
-    "generatedAt": "2026-11-15T08:56:35.069664+08:00",
-    "title": "AI生成视频能替代专业创作团队吗？",
-    "domainTag": "AI与内容创作",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "乱翻书"
-    ],
-    "episodeIds": [
-      "6af316b6b4a4e20202f7cbd2",
-      "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-    ],
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "Agent需理解用户真实需求并做出专业判断",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      },
-      {
-        "podcast": "乱翻书",
-        "point": "一个人用AI做漫剧16亿播放，投入不到15万",
-        "episodeId": "6af316b6b4a4e20202f7cbd2"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:a5ec38f0c70042342f298b85cc314aa66e70bd3bbaa7ff300078735c79eb87ad",
-    "createdAt": "2026-11-15T08:56:35.069664+08:00",
-    "updatedAt": "2026-11-15T08:56:35.069664+08:00"
-  },
-  {
-    "generatedAt": "2026-11-15T08:56:35.069664+08:00",
-    "title": "AI助手该记住你多少隐私才够好用？",
-    "domainTag": "AI与隐私",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6aee45dab4a4e20202f5f73f",
-      "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "Illia认为AI应保护隐私、与用户目标一致",
-        "episodeId": "6aee45dab4a4e20202f5f73f"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "通用Agent掌握用户长期积累的个人信息和上下文",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:b745837564e431db99af6975e167adc7761ccdaf4701d28dd7708234fece0e12",
     "createdAt": "2026-11-15T08:56:35.069664+08:00",
     "updatedAt": "2026-11-15T08:56:35.069664+08:00"
   }

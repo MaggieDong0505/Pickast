@@ -1,5 +1,43 @@
 [
   {
+    "title": "Agent要替人办事，数据平台得先变成什",
+    "domainTag": "AI基础设施与数据",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Agent需要多模态数据、上下文记忆和跨系统整合，数据库厂商",
+        "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Personal Agent要持续在线、理解个人偏好，前提是",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-03T00:41:34.863761+08:00",
+    "updatedAt": "2026-12-03T00:41:34.863761+08:00"
+  },
+  {
+    "title": "算力抢人大战，华尔街和硅谷的界限还在吗？",
+    "domainTag": "AI人才与产业边界",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "量化公司囤算力、抢人才、投资AI实验室，华尔街和硅谷在抢同一",
+        "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "算力与数据构成约束，训练和推理成本下降会改变对资源稀缺的判断",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-03T00:41:34.863761+08:00",
+    "updatedAt": "2026-12-03T00:41:34.863761+08:00"
+  },
+  {
     "title": "AI应用下半场，Coding之后谁能真正",
     "domainTag": "AI应用与商业化",
     "consensus": [

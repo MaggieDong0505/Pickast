@@ -1,37 +1,61 @@
 [
   {
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
-    "uniqueId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
-    "publishedAt": "2026-11-27T06:30:00+00:00",
-    "recencyScore": 8.99,
-    "valueScore": 7.79,
-    "totalScore": 8.33,
-    "domain": "商业",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
+    "uniqueId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+    "publishedAt": "2026-12-01T23:00:00+00:00",
+    "recencyScore": 10.0,
+    "valueScore": 8.23,
+    "totalScore": 9.03,
+    "domain": "AI",
     "selected": true,
-    "reason": "专业投资人复盘AI泡沫与科技股，观点密集、信号清晰"
+    "reason": "OceanBase CTO深度解析AI时代数据库变革与Agent数据需求，行业洞察扎实"
   },
   {
-    "podcastName": "硅谷101",
-    "episodeTitle": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
-    "uniqueId": "34b5fd41-4431-485c-98e6-c8a7008b2d62",
-    "publishedAt": "2026-11-24T23:30:00+00:00",
-    "recencyScore": 8.01,
-    "valueScore": 8.58,
-    "totalScore": 8.32,
-    "domain": "商业",
-    "selected": false,
-    "reason": ""
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+    "uniqueId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+    "publishedAt": "2026-12-02T09:30:00+00:00",
+    "recencyScore": 10.0,
+    "valueScore": 6.97,
+    "totalScore": 8.33,
+    "domain": "AI",
+    "selected": true,
+    "reason": "一线创业者复盘AI一年，对Agent、模型竞争与软件价值有大胆判断"
   },
   {
     "podcastName": "硅谷101",
     "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
     "uniqueId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
     "publishedAt": "2026-11-29T23:00:00+00:00",
-    "recencyScore": 10.0,
+    "recencyScore": 9.64,
     "valueScore": 6.9,
-    "totalScore": 8.29,
+    "totalScore": 8.13,
     "domain": "AI",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "硅谷101",
+    "episodeTitle": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
+    "uniqueId": "34b5fd41-4431-485c-98e6-c8a7008b2d62",
+    "publishedAt": "2026-11-24T23:30:00+00:00",
+    "recencyScore": 7.51,
+    "valueScore": 8.58,
+    "totalScore": 8.1,
+    "domain": "商业",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "年终总结1：极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
+    "uniqueId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
+    "publishedAt": "2026-11-27T06:30:00+00:00",
+    "recencyScore": 8.43,
+    "valueScore": 7.79,
+    "totalScore": 8.08,
+    "domain": "商业",
     "selected": false,
     "reason": ""
   },
@@ -40,9 +64,9 @@
     "episodeTitle": "E259｜机械神教与反人性策略：华尔街量化巨头的AI之路",
     "uniqueId": "bc105fa7-23de-4c70-a338-6d70daf9aed1",
     "publishedAt": "2026-11-22T23:00:00+00:00",
-    "recencyScore": 7.24,
+    "recencyScore": 6.79,
     "valueScore": 8.03,
-    "totalScore": 7.67,
+    "totalScore": 7.47,
     "domain": "商业",
     "selected": false,
     "reason": ""
@@ -52,9 +76,9 @@
     "episodeTitle": "当 AI 研发下一代 AI，人类研究员还剩下什么？|S10E36",
     "uniqueId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec",
     "publishedAt": "2026-11-18T12:00:00+00:00",
-    "recencyScore": 5.8,
+    "recencyScore": 5.43,
     "valueScore": 8.53,
-    "totalScore": 7.3,
+    "totalScore": 7.13,
     "domain": "AI",
     "selected": false,
     "reason": ""
@@ -64,21 +88,21 @@
     "episodeTitle": "E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？",
     "uniqueId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79",
     "publishedAt": "2026-11-26T23:00:00+00:00",
-    "recencyScore": 8.85,
+    "recencyScore": 8.3,
     "valueScore": 5.86,
-    "totalScore": 7.21,
+    "totalScore": 6.96,
     "domain": "商业",
-    "selected": true,
-    "reason": "拆解韩妆出海产业链与国策，案例扎实、视角独特"
+    "selected": false,
+    "reason": ""
   },
   {
     "podcastName": "硅谷101",
     "episodeTitle": "E257｜对话Vitalik：AI安全背后的哲学思想，有效利他主义如何影响硅谷？",
     "uniqueId": "7a1e61d3-f02c-498b-ac84-cf68f59b4ca9",
     "publishedAt": "2026-10-28T23:00:00+00:00",
-    "recencyScore": 2.08,
+    "recencyScore": 1.95,
     "valueScore": 10.0,
-    "totalScore": 6.44,
+    "totalScore": 6.38,
     "domain": "AI",
     "selected": false,
     "reason": ""
@@ -88,21 +112,9 @@
     "episodeTitle": "通用 AI 助手走向大众，垂直 Agent 的机遇藏在哪里？｜对话小影科技韩晟 S10E35",
     "uniqueId": "7b500b8f-cfde-4da1-9559-8128adcea8f6",
     "publishedAt": "2026-11-09T10:00:00+00:00",
-    "recencyScore": 3.68,
+    "recencyScore": 3.45,
     "valueScore": 8.23,
-    "totalScore": 6.18,
-    "domain": "AI",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！",
-    "uniqueId": "27157990-ab84-4b1b-b9d7-541acf1a38bc",
-    "publishedAt": "2026-11-29T21:00:00+00:00",
-    "recencyScore": 10.0,
-    "valueScore": 2.97,
-    "totalScore": 6.13,
+    "totalScore": 6.08,
     "domain": "AI",
     "selected": false,
     "reason": ""
@@ -112,10 +124,22 @@
     "episodeTitle": "Anthropic冲刺IPO：2万亿美元估值贵不贵？拆解Claude的增长、成本与竞争｜S10E34",
     "uniqueId": "03e51cc1-020d-4c30-8c07-8f8614b46e7f",
     "publishedAt": "2026-10-30T09:00:00+00:00",
-    "recencyScore": 2.23,
+    "recencyScore": 2.09,
     "valueScore": 9.1,
-    "totalScore": 6.01,
+    "totalScore": 5.95,
     "domain": "商业",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！",
+    "uniqueId": "27157990-ab84-4b1b-b9d7-541acf1a38bc",
+    "publishedAt": "2026-11-29T21:00:00+00:00",
+    "recencyScore": 9.6,
+    "valueScore": 2.97,
+    "totalScore": 5.95,
+    "domain": "AI",
     "selected": false,
     "reason": ""
   },
@@ -128,18 +152,6 @@
     "valueScore": 9.78,
     "totalScore": 5.83,
     "domain": "健康",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "从免费披萨到订错机票：硅谷创业者正在解决 Agent 的哪些麻烦？ | 硅谷线下活动 S10E33",
-    "uniqueId": "039d9703-e999-454e-b6f4-f3d42ff195be",
-    "publishedAt": "2026-10-22T11:00:00+00:00",
-    "recencyScore": 1.5,
-    "valueScore": 8.66,
-    "totalScore": 5.44,
-    "domain": "AI",
     "selected": false,
     "reason": ""
   },
@@ -168,6 +180,18 @@
     "reason": ""
   },
   {
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "从免费披萨到订错机票：硅谷创业者正在解决 Agent 的哪些麻烦？ | 硅谷线下活动 S10E33",
+    "uniqueId": "039d9703-e999-454e-b6f4-f3d42ff195be",
+    "publishedAt": "2026-10-22T11:00:00+00:00",
+    "recencyScore": 1.41,
+    "valueScore": 8.66,
+    "totalScore": 5.4,
+    "domain": "AI",
+    "selected": false,
+    "reason": ""
+  },
+  {
     "podcastName": "硅谷101",
     "episodeTitle": "E201｜OpenAI挑战通用型AI Agent，聊聊Agent的底层架构、AGI转折点与RL人才分布",
     "uniqueId": "aa07ca42-2e0c-4009-8e2f-9fca346bfaad",
@@ -188,18 +212,6 @@
     "valueScore": 8.81,
     "totalScore": 5.3,
     "domain": "AI",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
-    "uniqueId": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589",
-    "publishedAt": "2026-11-28T04:15:00+00:00",
-    "recencyScore": 9.4,
-    "valueScore": 1.9,
-    "totalScore": 5.28,
-    "domain": "商业",
     "selected": false,
     "reason": ""
   },
@@ -240,6 +252,18 @@
     "reason": ""
   },
   {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
+    "uniqueId": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589",
+    "publishedAt": "2026-11-28T04:15:00+00:00",
+    "recencyScore": 8.82,
+    "valueScore": 1.9,
+    "totalScore": 5.01,
+    "domain": "商业",
+    "selected": true,
+    "reason": "弗洛伊德收官，群体心理、脑科学反转与伯内斯营销史，信息密度极高"
+  },
+  {
     "podcastName": "What's Next｜科技早知道",
     "episodeTitle": "Snap 做了十年眼镜，终于等到它的时代了吗？| S10E30",
     "uniqueId": "f98c4370-6653-4af3-9a43-386bf0ea0547",
@@ -256,9 +280,9 @@
     "episodeTitle": "用光调控神经细胞：今年诺贝尔奖如何改变我们对情绪的理解？ | 串台「声东击西」S10E32",
     "uniqueId": "df4fa6fe-db30-4fb5-809f-67fe0b42ca3b",
     "publishedAt": "2026-10-16T10:00:00+00:00",
-    "recencyScore": 1.11,
+    "recencyScore": 1.04,
     "valueScore": 8.05,
-    "totalScore": 4.93,
+    "totalScore": 4.9,
     "domain": "AI",
     "selected": false,
     "reason": ""
@@ -272,18 +296,6 @@
     "valueScore": 7.78,
     "totalScore": 4.73,
     "domain": "科技",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "一把 Bass，藏着什么流行音乐的秘密？",
-    "uniqueId": "abb94660-2b59-4f44-a837-932c00158fa6",
-    "publishedAt": "2026-11-15T22:30:00+00:00",
-    "recencyScore": 5.1,
-    "valueScore": 4.37,
-    "totalScore": 4.7,
-    "domain": "文化",
     "selected": false,
     "reason": ""
   },
@@ -368,6 +380,18 @@
     "valueScore": 7.45,
     "totalScore": 4.55,
     "domain": "财经",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "一把 Bass，藏着什么流行音乐的秘密？",
+    "uniqueId": "abb94660-2b59-4f44-a837-932c00158fa6",
+    "publishedAt": "2026-11-15T22:30:00+00:00",
+    "recencyScore": 4.78,
+    "valueScore": 4.37,
+    "totalScore": 4.55,
+    "domain": "文化",
     "selected": false,
     "reason": ""
   },
@@ -660,18 +684,6 @@
     "reason": ""
   },
   {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP72: 弗洛伊德：为什么罪疚感专杀老实人？多巴胺生理骗局与超我的黑社会保护费",
-    "uniqueId": "d2034bb1-ab37-5166-bda1-b748bbeec89e",
-    "publishedAt": "2026-11-21T04:15:00+00:00",
-    "recencyScore": 6.63,
-    "valueScore": 2.23,
-    "totalScore": 4.21,
-    "domain": "文化",
-    "selected": false,
-    "reason": ""
-  },
-  {
     "podcastName": "硅谷101",
     "episodeTitle": "E131｜OpenAI动荡始末：两股硅谷势力的角逐与“执剑人”Ilya",
     "uniqueId": "63f1f1be-2eda-4f18-b793-54088db03510",
@@ -704,18 +716,6 @@
     "valueScore": 6.82,
     "totalScore": 4.2,
     "domain": "科技",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "庄达菲《感，觉》：把生活里的小事，慢慢写成歌",
-    "uniqueId": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7",
-    "publishedAt": "2026-11-22T22:30:00+00:00",
-    "recencyScore": 7.24,
-    "valueScore": 1.72,
-    "totalScore": 4.2,
-    "domain": "文化",
     "selected": false,
     "reason": ""
   },
@@ -1068,6 +1068,18 @@
     "reason": ""
   },
   {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP72: 弗洛伊德：为什么罪疚感专杀老实人？多巴胺生理骗局与超我的黑社会保护费",
+    "uniqueId": "d2034bb1-ab37-5166-bda1-b748bbeec89e",
+    "publishedAt": "2026-11-21T04:15:00+00:00",
+    "recencyScore": 6.21,
+    "valueScore": 2.23,
+    "totalScore": 4.02,
+    "domain": "文化",
+    "selected": false,
+    "reason": ""
+  },
+  {
     "podcastName": "硅谷101",
     "episodeTitle": "E238｜聊聊Harness时代AI-First的组织架构：从信任人到信任AI",
     "uniqueId": "51260de8-60ef-4b76-b3e5-2e559c4a0923",
@@ -1076,6 +1088,18 @@
     "valueScore": 6.46,
     "totalScore": 4.0,
     "domain": "AI",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "庄达菲《感，觉》：把生活里的小事，慢慢写成歌",
+    "uniqueId": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7",
+    "publishedAt": "2026-11-22T22:30:00+00:00",
+    "recencyScore": 6.78,
+    "valueScore": 1.72,
+    "totalScore": 4.0,
+    "domain": "文化",
     "selected": false,
     "reason": ""
   },
@@ -1147,18 +1171,6 @@
     "recencyScore": 1.0,
     "valueScore": 6.39,
     "totalScore": 3.96,
-    "domain": "AI",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "硅谷101",
-    "episodeTitle": "E256｜Agent、机器人与制药，谁先被GPT-6 Astra改写？",
-    "uniqueId": "9e6e1db1-f30b-492d-8a09-d8756b9df700",
-    "publishedAt": "2026-10-19T23:00:00+00:00",
-    "recencyScore": 1.32,
-    "valueScore": 6.1,
-    "totalScore": 3.95,
     "domain": "AI",
     "selected": false,
     "reason": ""
@@ -1244,6 +1256,18 @@
     "valueScore": 6.3,
     "totalScore": 3.92,
     "domain": "文化",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "硅谷101",
+    "episodeTitle": "E256｜Agent、机器人与制药，谁先被GPT-6 Astra改写？",
+    "uniqueId": "9e6e1db1-f30b-492d-8a09-d8756b9df700",
+    "publishedAt": "2026-10-19T23:00:00+00:00",
+    "recencyScore": 1.24,
+    "valueScore": 6.1,
+    "totalScore": 3.91,
+    "domain": "AI",
     "selected": false,
     "reason": ""
   },
@@ -1544,18 +1568,6 @@
     "valueScore": 6.09,
     "totalScore": 3.8,
     "domain": "情感",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "硅谷101",
-    "episodeTitle": "E258｜聊聊硅谷创业“修道院”HF0与OpenRouter早期故事",
-    "uniqueId": "f6618818-b288-4798-bab8-d60d77c70aff",
-    "publishedAt": "2026-11-09T23:00:00+00:00",
-    "recencyScore": 3.78,
-    "valueScore": 3.79,
-    "totalScore": 3.79,
-    "domain": "商业",
     "selected": false,
     "reason": ""
   },
@@ -2107,6 +2119,18 @@
     "recencyScore": 1.0,
     "valueScore": 5.89,
     "totalScore": 3.69,
+    "domain": "商业",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "硅谷101",
+    "episodeTitle": "E258｜聊聊硅谷创业“修道院”HF0与OpenRouter早期故事",
+    "uniqueId": "f6618818-b288-4798-bab8-d60d77c70aff",
+    "publishedAt": "2026-11-09T23:00:00+00:00",
+    "recencyScore": 3.55,
+    "valueScore": 3.79,
+    "totalScore": 3.68,
     "domain": "商业",
     "selected": false,
     "reason": ""
@@ -5088,18 +5112,6 @@
     "reason": ""
   },
   {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP71: 弗洛伊德：一仆侍三主的受气包，夹在禽兽本我与道德大棒之间的打工人自我",
-    "uniqueId": "e1df9736-9c99-5ca8-b170-6b44d92b345f",
-    "publishedAt": "2026-11-14T04:15:00+00:00",
-    "recencyScore": 4.67,
-    "valueScore": 1.71,
-    "totalScore": 3.04,
-    "domain": "职场",
-    "selected": false,
-    "reason": ""
-  },
-  {
     "podcastName": "硅谷101",
     "episodeTitle": "E148读书日特辑｜那些改变世界的人，热爱、信仰与坚持的故事（附诺奖采访）",
     "uniqueId": "a27bfaba-d4da-4ac9-a87f-6df0a82966b4",
@@ -5636,6 +5648,18 @@
     "valueScore": 4.49,
     "totalScore": 2.92,
     "domain": "科技",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP71: 弗洛伊德：一仆侍三主的受气包，夹在禽兽本我与道德大棒之间的打工人自我",
+    "uniqueId": "e1df9736-9c99-5ca8-b170-6b44d92b345f",
+    "publishedAt": "2026-11-14T04:15:00+00:00",
+    "recencyScore": 4.38,
+    "valueScore": 1.71,
+    "totalScore": 2.91,
+    "domain": "职场",
     "selected": false,
     "reason": ""
   },
@@ -6300,18 +6324,6 @@
     "reason": ""
   },
   {
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "10月新歌推荐丨朱婧汐、柏林护士、LISA 、Ashe…不要错过！",
-    "uniqueId": "b905f17c-056a-40aa-8aa3-bad510461156",
-    "publishedAt": "2026-10-29T21:30:00+00:00",
-    "recencyScore": 2.17,
-    "valueScore": 3.24,
-    "totalScore": 2.76,
-    "domain": "文化",
-    "selected": false,
-    "reason": ""
-  },
-  {
     "podcastName": "啊！是猫咪呀",
     "episodeTitle": "S1.E14《阿黛尔的生活》欲望退潮后，阻挡我们相爱的一切都原形毕露",
     "uniqueId": "b9b32b9c-9a01-46cf-bc5e-d99a27a8420b",
@@ -6584,6 +6596,18 @@
     "valueScore": 4.09,
     "totalScore": 2.7,
     "domain": "科技",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "10月新歌推荐丨朱婧汐、柏林护士、LISA 、Ashe…不要错过！",
+    "uniqueId": "b905f17c-056a-40aa-8aa3-bad510461156",
+    "publishedAt": "2026-10-29T21:30:00+00:00",
+    "recencyScore": 2.04,
+    "valueScore": 3.24,
+    "totalScore": 2.7,
+    "domain": "文化",
     "selected": false,
     "reason": ""
   },
@@ -7488,18 +7512,6 @@
     "reason": ""
   },
   {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP69: 从硅谷到深圳再到肯尼亚田间：老登眼中，一个具身智能数据狂飙背后的精英草台班子",
-    "uniqueId": "b57d6503-1765-50da-8911-f95a69d45f02",
-    "publishedAt": "2026-10-31T13:45:00+00:00",
-    "recencyScore": 2.37,
-    "valueScore": 2.45,
-    "totalScore": 2.41,
-    "domain": "AI",
-    "selected": false,
-    "reason": ""
-  },
-  {
     "podcastName": "What's Next｜科技早知道",
     "episodeTitle": "S5E20｜打了疫苗我们还用担心 Delta 吗？",
     "uniqueId": "92cf4a59-8d7d-44ff-994b-680ec0738c39",
@@ -7716,6 +7728,18 @@
     "reason": ""
   },
   {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP69: 从硅谷到深圳再到肯尼亚田间：老登眼中，一个具身智能数据狂飙背后的精英草台班子",
+    "uniqueId": "b57d6503-1765-50da-8911-f95a69d45f02",
+    "publishedAt": "2026-10-31T13:45:00+00:00",
+    "recencyScore": 2.22,
+    "valueScore": 2.45,
+    "totalScore": 2.35,
+    "domain": "AI",
+    "selected": false,
+    "reason": ""
+  },
+  {
     "podcastName": "Vibration 歪波音室",
     "episodeTitle": "再听孙燕姿：把青春唱成日常",
     "uniqueId": "b7f33d48-e268-437d-bbb5-b77a649f6700",
@@ -7896,18 +7920,6 @@
     "reason": ""
   },
   {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP70: 弗洛伊德：黑夜的闯入者，潜意识的发现与泛性论真相",
-    "uniqueId": "cf828f9b-aec5-59ed-9941-414612d9f0cf",
-    "publishedAt": "2026-11-07T04:40:00+00:00",
-    "recencyScore": 3.29,
-    "valueScore": 1.45,
-    "totalScore": 2.28,
-    "domain": "生活",
-    "selected": false,
-    "reason": ""
-  },
-  {
     "podcastName": "硅谷101",
     "episodeTitle": "S3E94｜关于新冠、疫苗和阳了之后的一些科普",
     "uniqueId": "173492fa-4c4a-4ddb-9272-b38d4339ce4d",
@@ -7969,18 +7981,6 @@
   },
   {
     "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "神专丨《Innervisions》：在失序的世界里，仍然相信明天",
-    "uniqueId": "8aa1315f-a882-43bb-85c4-09ddf3181919",
-    "publishedAt": "2026-10-22T21:09:31+00:00",
-    "recencyScore": 1.53,
-    "valueScore": 2.86,
-    "totalScore": 2.26,
-    "domain": "文化",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Vibration 歪波音室",
     "episodeTitle": "神专丨月之暗面，Pink Floyd 的哲学唱诗",
     "uniqueId": "7769c1af-1706-4c01-8e31-47cc229b7af7",
     "publishedAt": "2025-08-20T14:02:07+00:00",
@@ -8024,18 +8024,6 @@
     "valueScore": 3.26,
     "totalScore": 2.24,
     "domain": "文化",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP67: 判断力批判：AI短剧狂潮，万卡集群的崇高与一根草叶的牛顿",
-    "uniqueId": "0446eed4-2a6e-539a-a4ab-4fd8beac4a9b",
-    "publishedAt": "2026-10-17T02:15:00+00:00",
-    "recencyScore": 1.15,
-    "valueScore": 3.09,
-    "totalScore": 2.22,
-    "domain": "AI",
     "selected": false,
     "reason": ""
   },
@@ -8112,6 +8100,18 @@
     "reason": ""
   },
   {
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "神专丨《Innervisions》：在失序的世界里，仍然相信明天",
+    "uniqueId": "8aa1315f-a882-43bb-85c4-09ddf3181919",
+    "publishedAt": "2026-10-22T21:09:31+00:00",
+    "recencyScore": 1.44,
+    "valueScore": 2.86,
+    "totalScore": 2.22,
+    "domain": "文化",
+    "selected": false,
+    "reason": ""
+  },
+  {
     "podcastName": "硅谷101",
     "episodeTitle": "31: 《赛博朋克2077》之重新定义VR：眩晕早已成为过去式",
     "uniqueId": "f1a09dc4-de61-49d6-9909-64c30c55fd9b",
@@ -8168,6 +8168,30 @@
     "valueScore": 3.18,
     "totalScore": 2.2,
     "domain": "科技",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP70: 弗洛伊德：黑夜的闯入者，潜意识的发现与泛性论真相",
+    "uniqueId": "cf828f9b-aec5-59ed-9941-414612d9f0cf",
+    "publishedAt": "2026-11-07T04:40:00+00:00",
+    "recencyScore": 3.09,
+    "valueScore": 1.45,
+    "totalScore": 2.19,
+    "domain": "生活",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP67: 判断力批判：AI短剧狂潮，万卡集群的崇高与一根草叶的牛顿",
+    "uniqueId": "0446eed4-2a6e-539a-a4ab-4fd8beac4a9b",
+    "publishedAt": "2026-10-17T02:15:00+00:00",
+    "recencyScore": 1.08,
+    "valueScore": 3.09,
+    "totalScore": 2.19,
+    "domain": "AI",
     "selected": false,
     "reason": ""
   },
@@ -9072,18 +9096,6 @@
     "reason": ""
   },
   {
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP68: 信息熵与极大似然：从蒸汽机煤烟到大模型损失函数，为什么两百年来我们都在用log计算命运？",
-    "uniqueId": "d4f9f654-6775-5653-8c63-02f1d8cabf3d",
-    "publishedAt": "2026-10-24T23:25:00+00:00",
-    "recencyScore": 1.7,
-    "valueScore": 2.03,
-    "totalScore": 1.88,
-    "domain": "AI",
-    "selected": false,
-    "reason": ""
-  },
-  {
     "podcastName": "Vibration 歪波音室",
     "episodeTitle": "5月新歌推荐丨雷擎、汪川、LE SSERAFIM、BIBI…不容错过❤️！",
     "uniqueId": "08032ebb-cef8-472a-979d-46486f3017c0",
@@ -9169,18 +9181,6 @@
   },
   {
     "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "🌃舒缓睡前 Mixtape：沉浸入流",
-    "uniqueId": "1b762123-aaf3-475f-9728-61fbf78d31c7",
-    "publishedAt": "2026-11-09T13:00:00+00:00",
-    "recencyScore": 3.7,
-    "valueScore": 0.32,
-    "totalScore": 1.84,
-    "domain": "文化",
-    "selected": false,
-    "reason": ""
-  },
-  {
-    "podcastName": "Vibration 歪波音室",
     "episodeTitle": "神专丨何勇《垃圾场》：一张唱片，和那阵吹过北京、台北与香港的风",
     "uniqueId": "87efc8fd-7eaa-49cb-83cb-bb17f94bc7d2",
     "publishedAt": "2026-09-20T21:30:00+00:00",
@@ -9188,6 +9188,18 @@
     "valueScore": 2.52,
     "totalScore": 1.84,
     "domain": "文化",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP68: 信息熵与极大似然：从蒸汽机煤烟到大模型损失函数，为什么两百年来我们都在用log计算命运？",
+    "uniqueId": "d4f9f654-6775-5653-8c63-02f1d8cabf3d",
+    "publishedAt": "2026-10-24T23:25:00+00:00",
+    "recencyScore": 1.59,
+    "valueScore": 2.03,
+    "totalScore": 1.83,
+    "domain": "AI",
     "selected": false,
     "reason": ""
   },
@@ -9440,6 +9452,18 @@
     "valueScore": 2.35,
     "totalScore": 1.74,
     "domain": "财经",
+    "selected": false,
+    "reason": ""
+  },
+  {
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "🌃舒缓睡前 Mixtape：沉浸入流",
+    "uniqueId": "1b762123-aaf3-475f-9728-61fbf78d31c7",
+    "publishedAt": "2026-11-09T13:00:00+00:00",
+    "recencyScore": 3.47,
+    "valueScore": 0.32,
+    "totalScore": 1.74,
+    "domain": "文化",
     "selected": false,
     "reason": ""
   },

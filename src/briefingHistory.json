@@ -1,5 +1,26 @@
 [
   {
+    "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
+    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
+    "fingerprint": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+  },
+  {
+    "episodeId": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
+    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
+    "fingerprint": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589"
+  },
+  {
+    "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
+    "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+  },
+  {
     "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
     "podcastName": "What's Next｜科技早知道",
     "episodeTitle": "极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
@@ -187,26 +208,5 @@
     "episodeTitle": "117.女性被激素控制的一生",
     "generatedAt": "2026-11-17T11:39:43.918160+08:00",
     "fingerprint": "6afaea1bfe62f8f52c4c14b5"
-  },
-  {
-    "episodeId": "6af92b1a3caef3b52f55dd0b",
-    "podcastName": "那里的城",
-    "episodeTitle": "27.深圳｜APEC中国年，从\"深圳速度\"到\"深圳尺度\"",
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "fingerprint": "6af92b1a3caef3b52f55dd0b"
-  },
-  {
-    "episodeId": "6af8a6ea3caef3b52f55c2c7",
-    "podcastName": "跨国串门儿计划",
-    "episodeTitle": "#830.Yann LeCun：世界模型与下一场 AI 革命 | 南洋理工大学高等研究所公开讲座",
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "fingerprint": "6af8a6ea3caef3b52f55c2c7"
-  },
-  {
-    "episodeId": "6af9aca7fe62f8f52c4b88f1",
-    "podcastName": "声动早咖啡",
-    "episodeTitle": "黄仁勋突然告别英伟达，「科技界摇滚明星」离职影响几何？",
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "fingerprint": "6af9aca7fe62f8f52c4b88f1"
   }
 ]
