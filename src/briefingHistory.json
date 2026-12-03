@@ -1,5 +1,26 @@
 [
   {
+    "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+    "generatedAt": "2026-12-04T04:57:51.802559+08:00",
+    "fingerprint": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+  },
+  {
+    "episodeId": "39847cb5-17e0-46ee-a556-99847c8d439d",
+    "podcastName": "啊！是猫咪呀",
+    "episodeTitle": "S6.E4 开始总是分分钟都妙不可言，然后呢？",
+    "generatedAt": "2026-12-04T04:57:51.802559+08:00",
+    "fingerprint": "39847cb5-17e0-46ee-a556-99847c8d439d"
+  },
+  {
+    "episodeId": "27157990-ab84-4b1b-b9d7-541acf1a38bc",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！",
+    "generatedAt": "2026-12-04T04:57:51.802559+08:00",
+    "fingerprint": "27157990-ab84-4b1b-b9d7-541acf1a38bc"
+  },
+  {
     "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57",
     "podcastName": "硅谷101",
     "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
@@ -187,26 +208,5 @@
     "episodeTitle": "#834.海贼王·尾田荣一郎：为什么我非得画到截稿前最后一刻？",
     "generatedAt": "2026-11-18T10:49:28.977920+08:00",
     "fingerprint": "6afc7602a4a79edf137ad929"
-  },
-  {
-    "episodeId": "6afad5c6fe62f8f52c4c0c1f",
-    "podcastName": "纵横四海",
-    "episodeTitle": "EP89 费曼12问题：打造一个支撑你生活顺利运转的人生操作系统（Life OS）",
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "fingerprint": "6afad5c6fe62f8f52c4c0c1f"
-  },
-  {
-    "episodeId": "6af936ea14d01a26f8a9fd94",
-    "podcastName": "十字路口Crossing",
-    "episodeTitle": "【年终复盘③】用 Kimi 加速 Kimi：RSI前夜，一个AI infra人的10个Aha Moments｜对话赵晨阳",
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "fingerprint": "6af936ea14d01a26f8a9fd94"
-  },
-  {
-    "episodeId": "6afaea1bfe62f8f52c4c14b5",
-    "podcastName": "思文，败类",
-    "episodeTitle": "117.女性被激素控制的一生",
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "fingerprint": "6afaea1bfe62f8f52c4c14b5"
   }
 ]
