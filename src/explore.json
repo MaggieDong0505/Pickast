@@ -1,5 +1,92 @@
 [
   {
+    "title": "AI基建的万亿投入，钱能赚回来吗？",
+    "domainTag": "AI投资与回报",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "AI融资定价机制不完善，收入兑现是最大考验",
+        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "投资人追问从投多少转向何时赚回来，需追踪真实付费需求",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "divergence": [
+      {
+        "podcast": "硅谷101",
+        "point": "融资结构脆弱，需求兑现前企业可能先倒在交付环节",
+        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "若需求持续增长且投资节奏放缓，产业可转向稳健扩张",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "createdAt": "2026-11-28T11:11:41.023732+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
+    "title": "AI实验室死磕顶级难题，是在证明能力还是",
+    "domainTag": "AI能力边界与竞争叙事",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "数学形式化验证成为展示模型长程推理能力的试金石",
+        "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "模型竞争进入智能与成本双维度的帕累托前沿比拼",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
+    "title": "出海做生意，产品力和文化叙事哪个更管用？",
+    "domainTag": "消费品牌与出海策略",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "韩妆靠上下游产业链组团出海加文化国策辅助产品",
+        "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "中国科技公司出海需在投入时机与资源分配上做取舍",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
+    "title": "多智能体协作，为什么总在自审环节翻车？",
+    "domainTag": "AI工程与多智能体系统",
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "让AI自己设计、编码、测试、验收，天然存在自审盲区",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Agent从办公助手走向持续在线，授权与可靠性是核心门槛",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
     "title": "AI把研发加速后，新增利润会流向谁？",
     "domainTag": "AI与产业价值分配",
     "consensus": [
@@ -155,25 +242,6 @@
         "podcast": "Peril Crosser 渡厄",
         "point": "升华与创造的动力源于本能转化，人类心智结构有其独特性",
         "episodeId": "e1df9736-9c99-5ca8-b170-6b44d92b345f"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-28T11:11:41.023732+08:00",
-    "updatedAt": "2026-11-28T11:11:41.023732+08:00"
-  },
-  {
-    "title": "AI基建的万亿投入，钱能赚回来吗？",
-    "domainTag": "AI投资与回报",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "AI融资定价机制不完善，收入兑现是最大考验",
-        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "投资人追问从投多少转向何时赚回来，需追踪真实付费需求",
-        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
       }
     ],
     "divergence": [],
@@ -561,25 +629,6 @@
     "updatedAt": "2026-11-16T08:54:44.602722+08:00"
   },
   {
-    "title": "AI时代读大学和研究生还有价值吗？",
-    "domainTag": "AI与教育",
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "LeCun认为世界模型学习路径不同于文本训练，教育需重估",
-        "episodeId": "6af8a6ea3caef3b52f55c2c7"
-      },
-      {
-        "podcast": "时雨集",
-        "point": "AI冲击岗位，学生间差距正在被拉开",
-        "episodeId": "6af1b8a9b4a4e20202f73529"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-15T08:56:35.069664+08:00",
-    "updatedAt": "2026-11-15T08:56:35.069664+08:00"
-  },
-  {
     "title": "AI研究能实现递归自我改进吗？",
     "domainTag": "AI前沿",
     "consensus": [
@@ -592,25 +641,6 @@
         "podcast": "十字路口Crossing",
         "point": "RSI已来，Anthropic文章令人毛骨悚然",
         "episodeId": "6ae6e230c96c8942ec156ed6"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-15T08:56:35.069664+08:00",
-    "updatedAt": "2026-11-15T08:56:35.069664+08:00"
-  },
-  {
-    "title": "AI让公司管理变透明是好事吗？",
-    "domainTag": "AI与管理",
-    "consensus": [
-      {
-        "podcast": "诗梳风",
-        "point": "AI让业务数据显形，先让事实看得见再谈管理",
-        "episodeId": "6aebe3e1c33509d829765719"
-      },
-      {
-        "podcast": "跨域请求",
-        "point": "Agent接入群聊后多人协作，责任反而模糊化",
-        "episodeId": "6af6c7153caef3b52f553332"
       }
     ],
     "divergence": [],

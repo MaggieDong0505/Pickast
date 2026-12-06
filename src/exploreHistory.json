@@ -1,5 +1,132 @@
 [
   {
+    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
+    "title": "AI基建的万亿投入，钱能赚回来吗？",
+    "domainTag": "AI投资与回报",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "34b5fd41-4431-485c-98e6-c8a7008b2d62",
+      "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "AI融资定价机制不完善，收入兑现是最大考验",
+        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "投资人追问从投多少转向何时赚回来，需追踪真实付费需求",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "divergence": [
+      {
+        "podcast": "硅谷101",
+        "point": "融资结构脆弱，需求兑现前企业可能先倒在交付环节",
+        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "若需求持续增长且投资节奏放缓，产业可转向稳健扩张",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "fingerprint": "v1:6c854daa0640766bc7fcf9a5697bf796d6a7635791b97678e8b0edda00b408d3",
+    "createdAt": "2026-11-28T11:11:41.023732+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
+    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
+    "title": "多智能体协作，为什么总在自审环节翻车？",
+    "domainTag": "AI工程与多智能体系统",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "What's Next｜科技早知道"
+    ],
+    "episodeIds": [
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+      "c16cd17d-5c4f-55ad-9c62-c79191764424"
+    ],
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "让AI自己设计、编码、测试、验收，天然存在自审盲区",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Agent从办公助手走向持续在线，授权与可靠性是核心门槛",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:5d537b05cef97b24a8c1fb39437f9e4bf6a85db3665648e62263cb29805ee303",
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
+    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
+    "title": "AI实验室死磕顶级难题，是在证明能力还是",
+    "domainTag": "AI能力边界与竞争叙事",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+      "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "数学形式化验证成为展示模型长程推理能力的试金石",
+        "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "模型竞争进入智能与成本双维度的帕累托前沿比拼",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:427b4c077ccae007f16b2becdb88a134ed17892f50654739425c84195f161608",
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
+    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
+    "title": "出海做生意，产品力和文化叙事哪个更管用？",
+    "domainTag": "消费品牌与出海策略",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79",
+      "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "韩妆靠上下游产业链组团出海加文化国策辅助产品",
+        "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "中国科技公司出海需在投入时机与资源分配上做取舍",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:001f1b3e488a486a4a6f7e0ead0f1b818fb76ddf15d306cca4a943fcc0ae0009",
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
+  },
+  {
     "generatedAt": "2026-12-04T04:57:51.802559+08:00",
     "title": "AI把研发加速后，新增利润会流向谁？",
     "domainTag": "AI与产业价值分配",
@@ -211,35 +338,6 @@
     "fingerprint": "v1:8892cf5f061c22724f9fc133fb99e78142cf5737599fdd4dff106bc4d6ab2bec",
     "createdAt": "2026-11-30T10:35:12.719938+08:00",
     "updatedAt": "2026-11-30T10:35:12.719938+08:00"
-  },
-  {
-    "generatedAt": "2026-11-28T11:11:41.023732+08:00",
-    "title": "AI基建的万亿投入，钱能赚回来吗？",
-    "domainTag": "AI投资与回报",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "34b5fd41-4431-485c-98e6-c8a7008b2d62",
-      "a2f80cf4-a36c-4650-9801-56e2049fdc08"
-    ],
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "AI融资定价机制不完善，收入兑现是最大考验",
-        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "投资人追问从投多少转向何时赚回来，需追踪真实付费需求",
-        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:6c854daa0640766bc7fcf9a5697bf796d6a7635791b97678e8b0edda00b408d3",
-    "createdAt": "2026-11-28T11:11:41.023732+08:00",
-    "updatedAt": "2026-11-28T11:11:41.023732+08:00"
   },
   {
     "generatedAt": "2026-11-28T11:11:41.023732+08:00",
@@ -791,92 +889,5 @@
     "fingerprint": "v1:80ee86c2556f03b7d438424de40cb0dbde1c3cf07921d5155061b9e34c27f14d",
     "createdAt": "2026-11-16T08:54:44.602722+08:00",
     "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "title": "美国选民为何用选票惩罚执政党？",
-    "domainTag": "国际政治",
-    "podcasts": [
-      "贝望录",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6af030b3b4a4e20202f68499",
-      "6af5b83f14d01a26f8a8ee10"
-    ],
-    "consensus": [
-      {
-        "podcast": "贝望录",
-        "point": "选民看钱包和日子而非宏观数据",
-        "episodeId": "6af5b83f14d01a26f8a8ee10"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "Chamath承认完全搞错，选民在意生活成本",
-        "episodeId": "6af030b3b4a4e20202f68499"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:9099bfec761db152ee8210a5d1458e9a7fb900d3c8154e07333793323eb3ac38",
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "title": "努力和方向哪个更决定人生走向？",
-    "domainTag": "成长与心态",
-    "podcasts": [
-      "搞钱女孩",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6aeb19c297726cd4675cc214",
-      "6aeb8974c33509d8297642ef"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "光拼命未必能走到想去的地方",
-        "episodeId": "6aeb19c297726cd4675cc214"
-      },
-      {
-        "podcast": "搞钱女孩",
-        "point": "李蕾靠转型方向而非蛮力走出谷底",
-        "episodeId": "6aeb8974c33509d8297642ef"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:ecb8f4104a5931b1cbca0b18e2c90f93164cdbd1fcb2500680b41be2e36b83f5",
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "generatedAt": "2026-11-15T08:56:35.069664+08:00",
-    "title": "AI研究能实现递归自我改进吗？",
-    "domainTag": "AI前沿",
-    "podcasts": [
-      "十字路口Crossing",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6ae6e230c96c8942ec156ed6",
-      "6af8995114d01a26f8a9de4d"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "RSI已经开始，AI正加速AI自身研发",
-        "episodeId": "6af8995114d01a26f8a9de4d"
-      },
-      {
-        "podcast": "十字路口Crossing",
-        "point": "RSI已来，Anthropic文章令人毛骨悚然",
-        "episodeId": "6ae6e230c96c8942ec156ed6"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:efc01f215d52e3da663f107d11c3b3cc2a6b7109cd11f9993fa95a3fe0ecd630",
-    "createdAt": "2026-11-15T08:56:35.069664+08:00",
-    "updatedAt": "2026-11-15T08:56:35.069664+08:00"
   }
 ]

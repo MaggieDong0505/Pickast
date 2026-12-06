@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP74: 当AI学会自己批自己的假条：多智能体编排踩坑录，五个土办法与三针防翻车预防针",
+    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
+    "fingerprint": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+  },
+  {
+    "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
+    "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+  },
+  {
     "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
     "podcastName": "硅谷101",
     "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
@@ -194,19 +208,5 @@
     "episodeTitle": "EP.08 美元80年霸权之路：黄金、石油、债务与潮汐",
     "generatedAt": "2026-11-18T10:49:28.977920+08:00",
     "fingerprint": "6afc4ed4a4a79edf137ac531"
-  },
-  {
-    "episodeId": "6afb5e05a4a79edf137a56c0",
-    "podcastName": "跨国串门儿计划",
-    "episodeTitle": "#833. Muse 的崛起：本年度最成功消费产品发布内幕",
-    "generatedAt": "2026-11-18T10:49:28.977920+08:00",
-    "fingerprint": "6afb5e05a4a79edf137a56c0"
-  },
-  {
-    "episodeId": "6afc7602a4a79edf137ad929",
-    "podcastName": "跨国串门儿计划",
-    "episodeTitle": "#834.海贼王·尾田荣一郎：为什么我非得画到截稿前最后一刻？",
-    "generatedAt": "2026-11-18T10:49:28.977920+08:00",
-    "fingerprint": "6afc7602a4a79edf137ad929"
   }
 ]
