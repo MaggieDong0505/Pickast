@@ -1,5 +1,24 @@
 [
   {
+    "title": "韩妆靠文化叙事和产业链出海，中国品牌能复",
+    "domainTag": "消费品牌出海策略",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "韩妆出海靠ODM研发、营销概念和K-pop文化辅助的产业链组",
+        "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "技术门槛降低后，品牌稀缺性和信任比单纯产品力更关键",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-07T10:24:50.093877+08:00",
+    "updatedAt": "2026-12-07T10:24:50.093877+08:00"
+  },
+  {
     "title": "AI基建的万亿投入，钱能赚回来吗？",
     "domainTag": "AI投资与回报",
     "consensus": [
@@ -589,62 +608,5 @@
     "divergence": [],
     "createdAt": "2026-11-16T08:54:44.602722+08:00",
     "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "title": "努力和方向哪个更决定人生走向？",
-    "domainTag": "成长与心态",
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "光拼命未必能走到想去的地方",
-        "episodeId": "6aeb19c297726cd4675cc214"
-      },
-      {
-        "podcast": "搞钱女孩",
-        "point": "李蕾靠转型方向而非蛮力走出谷底",
-        "episodeId": "6aeb8974c33509d8297642ef"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "title": "美国选民为何用选票惩罚执政党？",
-    "domainTag": "国际政治",
-    "consensus": [
-      {
-        "podcast": "贝望录",
-        "point": "选民看钱包和日子而非宏观数据",
-        "episodeId": "6af5b83f14d01a26f8a8ee10"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "Chamath承认完全搞错，选民在意生活成本",
-        "episodeId": "6af030b3b4a4e20202f68499"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "title": "AI研究能实现递归自我改进吗？",
-    "domainTag": "AI前沿",
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "RSI已经开始，AI正加速AI自身研发",
-        "episodeId": "6af8995114d01a26f8a9de4d"
-      },
-      {
-        "podcast": "十字路口Crossing",
-        "point": "RSI已来，Anthropic文章令人毛骨悚然",
-        "episodeId": "6ae6e230c96c8942ec156ed6"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-15T08:56:35.069664+08:00",
-    "updatedAt": "2026-11-15T08:56:35.069664+08:00"
   }
 ]

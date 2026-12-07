@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
+    "generatedAt": "2026-12-07T10:24:50.093877+08:00",
+    "fingerprint": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+  },
+  {
+    "episodeId": "39847cb5-17e0-46ee-a556-99847c8d439d",
+    "podcastName": "啊！是猫咪呀",
+    "episodeTitle": "S6.E4 开始总是分分钟都妙不可言，然后呢？",
+    "generatedAt": "2026-12-07T10:24:50.093877+08:00",
+    "fingerprint": "39847cb5-17e0-46ee-a556-99847c8d439d"
+  },
+  {
     "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP74: 当AI学会自己批自己的假条：多智能体编排踩坑录，五个土办法与三针防翻车预防针",
@@ -194,19 +208,5 @@
     "episodeTitle": "#835. 特斯拉前总裁 Jon McNeill：马斯克不可思议的速度",
     "generatedAt": "2026-11-19T10:29:03.470010+08:00",
     "fingerprint": "6afe01efa4a79edf137b69ef"
-  },
-  {
-    "episodeId": "6afd8a6cfe62f8f52c4d2837",
-    "podcastName": "about热水频道",
-    "episodeTitle": "不想上班了，去学手艺能养活自己吗？｜110手作",
-    "generatedAt": "2026-11-19T10:29:03.470010+08:00",
-    "fingerprint": "6afd8a6cfe62f8f52c4d2837"
-  },
-  {
-    "episodeId": "6afc4ed4a4a79edf137ac531",
-    "podcastName": "十分吸引",
-    "episodeTitle": "EP.08 美元80年霸权之路：黄金、石油、债务与潮汐",
-    "generatedAt": "2026-11-18T10:49:28.977920+08:00",
-    "fingerprint": "6afc4ed4a4a79edf137ac531"
   }
 ]

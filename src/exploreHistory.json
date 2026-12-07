@@ -1,5 +1,34 @@
 [
   {
+    "generatedAt": "2026-12-07T10:24:50.093877+08:00",
+    "title": "韩妆靠文化叙事和产业链出海，中国品牌能复",
+    "domainTag": "消费品牌出海策略",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+      "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "韩妆出海靠ODM研发、营销概念和K-pop文化辅助的产业链组",
+        "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "技术门槛降低后，品牌稀缺性和信任比单纯产品力更关键",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:54cd8b148f4437f52649ee6145ba560271bb5924e7755d77104f395b87d83cf3",
+    "createdAt": "2026-12-07T10:24:50.093877+08:00",
+    "updatedAt": "2026-12-07T10:24:50.093877+08:00"
+  },
+  {
     "generatedAt": "2026-12-06T10:13:23.154014+08:00",
     "title": "AI基建的万亿投入，钱能赚回来吗？",
     "domainTag": "AI投资与回报",
@@ -858,35 +887,6 @@
     ],
     "divergence": [],
     "fingerprint": "v1:13d6db361aa1ca0b457c08ae834f3a992e407fc87b5bface152860a34e97b410",
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "title": "AI时代创业该做减法还是铺摊子？",
-    "domainTag": "创业方法论",
-    "podcasts": [
-      "硅谷101",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6aed718c5b7c4709bfe1f7c7",
-      "f6618818-b288-4798-bab8-d60d77c70aff"
-    ],
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "HF0的核心是做减法、聚焦唯一目标",
-        "episodeId": "f6618818-b288-4798-bab8-d60d77c70aff"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "融太多钱会让人误以为已经做成了什么",
-        "episodeId": "6aed718c5b7c4709bfe1f7c7"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:80ee86c2556f03b7d438424de40cb0dbde1c3cf07921d5155061b9e34c27f14d",
     "createdAt": "2026-11-16T08:54:44.602722+08:00",
     "updatedAt": "2026-11-16T08:54:44.602722+08:00"
   }
