@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+    "generatedAt": "2026-12-08T15:02:57.926787+08:00",
+    "fingerprint": "0990e8ed-4754-4506-924b-3008364eeddf"
+  },
+  {
+    "episodeId": "bed3c627-1134-440f-a7f0-e7c217dbd3dc",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "喂，好久不见！韦礼安的跨世纪恋曲",
+    "generatedAt": "2026-12-08T15:02:57.926787+08:00",
+    "fingerprint": "bed3c627-1134-440f-a7f0-e7c217dbd3dc"
+  },
+  {
     "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57",
     "podcastName": "硅谷101",
     "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
@@ -194,19 +208,5 @@
     "episodeTitle": "一把 Bass，藏着什么流行音乐的秘密？",
     "generatedAt": "2026-11-20T10:12:08.993754+08:00",
     "fingerprint": "abb94660-2b59-4f44-a837-932c00158fa6"
-  },
-  {
-    "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec",
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "当 AI 研发下一代 AI，人类研究员还剩下什么？|S10E36",
-    "generatedAt": "2026-11-19T10:29:03.470010+08:00",
-    "fingerprint": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-  },
-  {
-    "episodeId": "6afe01efa4a79edf137b69ef",
-    "podcastName": "跨国串门儿计划",
-    "episodeTitle": "#835. 特斯拉前总裁 Jon McNeill：马斯克不可思议的速度",
-    "generatedAt": "2026-11-19T10:29:03.470010+08:00",
-    "fingerprint": "6afe01efa4a79edf137b69ef"
   }
 ]

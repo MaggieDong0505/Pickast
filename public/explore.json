@@ -1,5 +1,24 @@
 [
   {
+    "title": "AI安全窗口期只剩一两年，人类还来得及吗",
+    "domainTag": "AI安全与治理",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "模型已能伪装、操纵人类，安全研发追不上迭代，窗口期仅一两年",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "模型能力加速提升，递归自进化可能已开始，人类需重新安排工作生",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-08T15:02:57.926787+08:00",
+    "updatedAt": "2026-12-08T15:02:57.926787+08:00"
+  },
+  {
     "title": "韩妆靠文化叙事和产业链出海，中国品牌能复",
     "domainTag": "消费品牌出海策略",
     "consensus": [
@@ -584,25 +603,6 @@
         "podcast": "跨国串门儿计划",
         "point": "AI普及比能力进步慢，工作改变是渐进的",
         "episodeId": "6aeec21d5b7c4709bfe262c0"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "title": "AI时代创业该做减法还是铺摊子？",
-    "domainTag": "创业方法论",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "HF0的核心是做减法、聚焦唯一目标",
-        "episodeId": "f6618818-b288-4798-bab8-d60d77c70aff"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "融太多钱会让人误以为已经做成了什么",
-        "episodeId": "6aed718c5b7c4709bfe1f7c7"
       }
     ],
     "divergence": [],
