@@ -1,5 +1,24 @@
 [
   {
+    "title": "AI攻破密码传言引发暴跌，恐慌合理吗？",
+    "domainTag": "AI安全与市场情绪",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Anthropic成果仍停留在理论阶段，市场担心的是未公开部",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "高预期叠加杠杆放大突发事件波动，跌幅未必与经营同步",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-09T13:29:56.272702+08:00",
+    "updatedAt": "2026-12-09T13:29:56.272702+08:00"
+  },
+  {
     "title": "AI安全窗口期只剩一两年，人类还来得及吗",
     "domainTag": "AI安全与治理",
     "consensus": [
@@ -584,25 +603,6 @@
         "podcast": "跨域请求",
         "point": "PR审核从逐行看代码变成看测试证据与架构图",
         "episodeId": "6af6c7153caef3b52f553332"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
-  },
-  {
-    "title": "AI冲击下哪些岗位还值得投入？",
-    "domainTag": "AI与就业",
-    "consensus": [
-      {
-        "podcast": "时雨集",
-        "point": "AI正在拉开学生之间的能力差距",
-        "episodeId": "6af1b8a9b4a4e20202f73529"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "AI普及比能力进步慢，工作改变是渐进的",
-        "episodeId": "6aeec21d5b7c4709bfe262c0"
       }
     ],
     "divergence": [],

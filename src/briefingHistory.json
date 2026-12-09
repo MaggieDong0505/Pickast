@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP74: 当AI学会自己批自己的假条：多智能体编排踩坑录，五个土办法与三针防翻车预防针",
+    "generatedAt": "2026-12-09T13:29:56.272702+08:00",
+    "fingerprint": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+  },
+  {
+    "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
+    "generatedAt": "2026-12-09T13:29:56.272702+08:00",
+    "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+  },
+  {
     "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf",
     "podcastName": "硅谷101",
     "episodeTitle": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
@@ -194,19 +208,5 @@
     "episodeTitle": "EP72: 弗洛伊德：为什么罪疚感专杀老实人？多巴胺生理骗局与超我的黑社会保护费",
     "generatedAt": "2026-11-22T09:07:21.534101+08:00",
     "fingerprint": "d2034bb1-ab37-5166-bda1-b748bbeec89e"
-  },
-  {
-    "episodeId": "e1df9736-9c99-5ca8-b170-6b44d92b345f",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP71: 弗洛伊德：一仆侍三主的受气包，夹在禽兽本我与道德大棒之间的打工人自我",
-    "generatedAt": "2026-11-20T10:12:08.993754+08:00",
-    "fingerprint": "e1df9736-9c99-5ca8-b170-6b44d92b345f"
-  },
-  {
-    "episodeId": "abb94660-2b59-4f44-a837-932c00158fa6",
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "一把 Bass，藏着什么流行音乐的秘密？",
-    "generatedAt": "2026-11-20T10:12:08.993754+08:00",
-    "fingerprint": "abb94660-2b59-4f44-a837-932c00158fa6"
   }
 ]

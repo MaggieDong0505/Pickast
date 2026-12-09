@@ -1,5 +1,34 @@
 [
   {
+    "generatedAt": "2026-12-09T13:29:56.272702+08:00",
+    "title": "AI攻破密码传言引发暴跌，恐慌合理吗？",
+    "domainTag": "AI安全与市场情绪",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "0990e8ed-4754-4506-924b-3008364eeddf",
+      "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Anthropic成果仍停留在理论阶段，市场担心的是未公开部",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "高预期叠加杠杆放大突发事件波动，跌幅未必与经营同步",
+        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:05d6fe3c44b3d52989581ed807a7ee79aba8caffd7ec75e8ed78c279fe7be732",
+    "createdAt": "2026-12-09T13:29:56.272702+08:00",
+    "updatedAt": "2026-12-09T13:29:56.272702+08:00"
+  },
+  {
     "generatedAt": "2026-12-08T15:02:57.926787+08:00",
     "title": "AI安全窗口期只剩一两年，人类还来得及吗",
     "domainTag": "AI安全与治理",
@@ -860,34 +889,5 @@
     "fingerprint": "v1:59b607ebfd5f2dd5a671f2c6475d7fbfc221f3310a44660187dc7a5948cf8883",
     "createdAt": "2026-11-17T11:39:43.918160+08:00",
     "updatedAt": "2026-11-17T11:39:43.918160+08:00"
-  },
-  {
-    "generatedAt": "2026-11-16T08:54:44.602722+08:00",
-    "title": "AI写代码越多，代码质量越难保证吗？",
-    "domainTag": "AI与软件工程",
-    "podcasts": [
-      "跨国串门儿计划",
-      "跨域请求"
-    ],
-    "episodeIds": [
-      "6af6c7153caef3b52f553332",
-      "6afa0750a4a79edf1379c6c0"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "关键不是写得更快，而是让验证流程足够可靠",
-        "episodeId": "6afa0750a4a79edf1379c6c0"
-      },
-      {
-        "podcast": "跨域请求",
-        "point": "PR审核从逐行看代码变成看测试证据与架构图",
-        "episodeId": "6af6c7153caef3b52f553332"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:8027def3d4be5eabb870561a4d7e3e1ed0a9a0ac9cf0af1294667e89d204263c",
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
   }
 ]
