@@ -1,5 +1,26 @@
 [
   {
+    "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+    "generatedAt": "2026-12-11T18:50:56.345169+08:00",
+    "fingerprint": "0990e8ed-4754-4506-924b-3008364eeddf"
+  },
+  {
+    "episodeId": "48886a6b-5b6b-4c22-8db0-e7faf9135409",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？",
+    "generatedAt": "2026-12-11T18:50:56.345169+08:00",
+    "fingerprint": "48886a6b-5b6b-4c22-8db0-e7faf9135409"
+  },
+  {
+    "episodeId": "bed3c627-1134-440f-a7f0-e7c217dbd3dc",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "喂，好久不见！韦礼安的跨世纪恋曲",
+    "generatedAt": "2026-12-11T18:50:56.345169+08:00",
+    "fingerprint": "bed3c627-1134-440f-a7f0-e7c217dbd3dc"
+  },
+  {
     "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP74: 当AI学会自己批自己的假条：多智能体编排踩坑录，五个土办法与三针防翻车预防针",
@@ -187,26 +208,5 @@
     "episodeTitle": "E259｜机械神教与反人性策略：华尔街量化巨头的AI之路",
     "generatedAt": "2026-11-23T09:30:36.477828+08:00",
     "fingerprint": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
-  },
-  {
-    "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec",
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "当 AI 研发下一代 AI，人类研究员还剩下什么？|S10E36",
-    "generatedAt": "2026-11-23T09:30:36.477828+08:00",
-    "fingerprint": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-  },
-  {
-    "episodeId": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7",
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "庄达菲《感，觉》：把生活里的小事，慢慢写成歌",
-    "generatedAt": "2026-11-23T09:30:36.477828+08:00",
-    "fingerprint": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7"
-  },
-  {
-    "episodeId": "d2034bb1-ab37-5166-bda1-b748bbeec89e",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP72: 弗洛伊德：为什么罪疚感专杀老实人？多巴胺生理骗局与超我的黑社会保护费",
-    "generatedAt": "2026-11-22T09:07:21.534101+08:00",
-    "fingerprint": "d2034bb1-ab37-5166-bda1-b748bbeec89e"
   }
 ]

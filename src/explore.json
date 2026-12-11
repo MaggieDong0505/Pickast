@@ -1,5 +1,53 @@
 [
   {
+    "title": "Agent要替人办事，数据平台得先变成什",
+    "domainTag": "AI基础设施与数据",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Agent需要多模态数据、上下文记忆和跨系统整合，数据库厂商",
+        "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Personal Agent要持续在线、理解个人偏好，前提是",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "Agent需要多模态数据和上下文记忆，数据库厂商在整合能力",
+        "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "模型竞争不只看智能，成本、速度和稳定性决定能否被用起来",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-03T00:41:34.863761+08:00",
+    "updatedAt": "2026-12-11T18:50:56.345169+08:00"
+  },
+  {
+    "title": "运动解压还是制造新焦虑？",
+    "domainTag": "运动与心理健康",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "运动提供可控性和正反馈，帮助重建对生活的掌控感",
+        "episodeId": "48886a6b-5b6b-4c22-8db0-e7faf9135409"
+      },
+      {
+        "podcast": "啊！是猫咪呀",
+        "point": "持续比强度更重要，察觉状态起伏并接受人生起落",
+        "episodeId": "39847cb5-17e0-46ee-a556-99847c8d439d"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-11T18:50:56.345169+08:00",
+    "updatedAt": "2026-12-11T18:50:56.345169+08:00"
+  },
+  {
     "title": "AI攻破密码传言引发暴跌，恐慌合理吗？",
     "domainTag": "AI安全与市场情绪",
     "consensus": [
@@ -180,25 +228,6 @@
     "divergence": [],
     "createdAt": "2026-12-04T04:57:51.802559+08:00",
     "updatedAt": "2026-12-04T04:57:51.802559+08:00"
-  },
-  {
-    "title": "Agent要替人办事，数据平台得先变成什",
-    "domainTag": "AI基础设施与数据",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "Agent需要多模态数据、上下文记忆和跨系统整合，数据库厂商",
-        "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "Personal Agent要持续在线、理解个人偏好，前提是",
-        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-12-03T00:41:34.863761+08:00",
-    "updatedAt": "2026-12-03T00:41:34.863761+08:00"
   },
   {
     "title": "算力抢人大战，华尔街和硅谷的界限还在吗？",
@@ -589,24 +618,5 @@
     "divergence": [],
     "createdAt": "2026-11-17T11:39:43.918160+08:00",
     "updatedAt": "2026-11-17T11:39:43.918160+08:00"
-  },
-  {
-    "title": "AI写代码越多，代码质量越难保证吗？",
-    "domainTag": "AI与软件工程",
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "关键不是写得更快，而是让验证流程足够可靠",
-        "episodeId": "6afa0750a4a79edf1379c6c0"
-      },
-      {
-        "podcast": "跨域请求",
-        "point": "PR审核从逐行看代码变成看测试证据与架构图",
-        "episodeId": "6af6c7153caef3b52f553332"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-16T08:54:44.602722+08:00",
-    "updatedAt": "2026-11-16T08:54:44.602722+08:00"
   }
 ]
