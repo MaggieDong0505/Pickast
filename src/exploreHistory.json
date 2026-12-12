@@ -1,5 +1,63 @@
 [
   {
+    "generatedAt": "2026-12-12T18:57:10.853230+08:00",
+    "title": "AI攻破RSA传言，普通人该恐慌吗？",
+    "domainTag": "AI安全与密码学",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "0990e8ed-4754-4506-924b-3008364eeddf",
+      "526f0106-7e65-5e73-be34-5aa99050efac"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "传言夸大，Anthropic成果仍停留在理论阶段，离现实尚远",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "普通人账号安全与底层抗量子换锁是两码事，不必急着改密码",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:f0b690c86058eab407b3810f4fbc1c3563ecf1712d21c3f34b548573783a7ee1",
+    "createdAt": "2026-12-12T18:57:10.853230+08:00",
+    "updatedAt": "2026-12-12T18:57:10.853230+08:00"
+  },
+  {
+    "generatedAt": "2026-12-12T18:57:10.853230+08:00",
+    "title": "AI做数学证明，算不算真正的数学理解？",
+    "domainTag": "AI与数学研究",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "526f0106-7e65-5e73-be34-5aa99050efac",
+      "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Lean代码通过核验但人类未理解论证，数学意义存疑",
+        "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "AI与形式化证明啃下难题，但存在翻译失真与理解陷阱",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:bc0b04cf1423bf93459905cb3bdca2599c6678cf3279a33b188b04a8b9408b0d",
+    "createdAt": "2026-12-12T18:57:10.853230+08:00",
+    "updatedAt": "2026-12-12T18:57:10.853230+08:00"
+  },
+  {
     "generatedAt": "2026-12-11T18:50:56.345169+08:00",
     "title": "运动解压还是制造新焦虑？",
     "domainTag": "运动与心理健康",
@@ -839,64 +897,6 @@
     ],
     "divergence": [],
     "fingerprint": "v1:281d70ac541e594e62a3f4f333222c7a32caae0e68686d325f569e6cd36865af",
-    "createdAt": "2026-11-17T11:39:43.918160+08:00",
-    "updatedAt": "2026-11-17T11:39:43.918160+08:00"
-  },
-  {
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "title": "AI能帮人找回做事的信念感吗？",
-    "domainTag": "AI与个人成长",
-    "podcasts": [
-      "about热水频道",
-      "纵横四海"
-    ],
-    "episodeIds": [
-      "6af47fb43caef3b52f545516",
-      "6afad5c6fe62f8f52c4c0c1f"
-    ],
-    "consensus": [
-      {
-        "podcast": "about热水频道",
-        "point": "从民国植物学家身上找回生活心气和做事信念",
-        "episodeId": "6af47fb43caef3b52f545516"
-      },
-      {
-        "podcast": "纵横四海",
-        "point": "用费曼12问题搭建人生OS，让知识真正进入生活",
-        "episodeId": "6afad5c6fe62f8f52c4c0c1f"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:ad3ec770506f08720f866119b06eff31505663d8a23af55448252befb24992f6",
-    "createdAt": "2026-11-17T11:39:43.918160+08:00",
-    "updatedAt": "2026-11-17T11:39:43.918160+08:00"
-  },
-  {
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "title": "出海品牌只做语言本地化够吗？",
-    "domainTag": "品牌出海",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "贝望录"
-    ],
-    "episodeIds": [
-      "6ae97c0297726cd4675bfe0b",
-      "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-    ],
-    "consensus": [
-      {
-        "podcast": "贝望录",
-        "point": "真正的本地化要理解当地用户当下喜欢什么",
-        "episodeId": "6ae97c0297726cd4675bfe0b"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "从巴西狂欢节到印度排灯节，文化差异需本地运营",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:d0d338ab5f5c88c18bf8a20636a9fc5095842ffe711a86f6f4c592fe2cb8e280",
     "createdAt": "2026-11-17T11:39:43.918160+08:00",
     "updatedAt": "2026-11-17T11:39:43.918160+08:00"
   }

@@ -1,5 +1,43 @@
 [
   {
+    "title": "AI做数学证明，算不算真正的数学理解？",
+    "domainTag": "AI与数学研究",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "Lean代码通过核验但人类未理解论证，数学意义存疑",
+        "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "AI与形式化证明啃下难题，但存在翻译失真与理解陷阱",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-12T18:57:10.853230+08:00",
+    "updatedAt": "2026-12-12T18:57:10.853230+08:00"
+  },
+  {
+    "title": "AI攻破RSA传言，普通人该恐慌吗？",
+    "domainTag": "AI安全与密码学",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "传言夸大，Anthropic成果仍停留在理论阶段，离现实尚远",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "普通人账号安全与底层抗量子换锁是两码事，不必急着改密码",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-12T18:57:10.853230+08:00",
+    "updatedAt": "2026-12-12T18:57:10.853230+08:00"
+  },
+  {
     "title": "Agent要替人办事，数据平台得先变成什",
     "domainTag": "AI基础设施与数据",
     "consensus": [
@@ -574,25 +612,6 @@
       {
         "podcast": "What's Next｜科技早知道",
         "point": "从巴西狂欢节到印度排灯节，文化差异需本地运营",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-17T11:39:43.918160+08:00",
-    "updatedAt": "2026-11-17T11:39:43.918160+08:00"
-  },
-  {
-    "title": "小赛道创业能成为巨头的盲区吗？",
-    "domainTag": "创业与小众市场",
-    "consensus": [
-      {
-        "podcast": "搞钱女孩",
-        "point": "小赛道就是商业壁垒，巨头看不上",
-        "episodeId": "6af4bcc53caef3b52f546272"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "满足小众个性化需求的小产品开始有新机会",
         "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
       }
     ],

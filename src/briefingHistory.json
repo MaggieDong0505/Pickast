@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP75: 别急着改银行卡密码：AI黑箱公关戏，看懂迭代哈希伪随机，数学格与量子换锁战",
+    "generatedAt": "2026-12-12T18:57:10.853230+08:00",
+    "fingerprint": "526f0106-7e65-5e73-be34-5aa99050efac"
+  },
+  {
     "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf",
     "podcastName": "硅谷101",
     "episodeTitle": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
@@ -201,12 +208,5 @@
     "episodeTitle": "EP72: 弗洛伊德：为什么罪疚感专杀老实人？多巴胺生理骗局与超我的黑社会保护费",
     "generatedAt": "2026-11-25T12:03:46.856886+08:00",
     "fingerprint": "d2034bb1-ab37-5166-bda1-b748bbeec89e"
-  },
-  {
-    "episodeId": "bc105fa7-23de-4c70-a338-6d70daf9aed1",
-    "podcastName": "硅谷101",
-    "episodeTitle": "E259｜机械神教与反人性策略：华尔街量化巨头的AI之路",
-    "generatedAt": "2026-11-23T09:30:36.477828+08:00",
-    "fingerprint": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
   }
 ]
