@@ -3,6 +3,27 @@
     "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP75: 别急着改银行卡密码：AI黑箱公关戏，看懂迭代哈希伪随机，数学格与量子换锁战",
+    "generatedAt": "2026-12-15T23:20:36.471127+08:00",
+    "fingerprint": "526f0106-7e65-5e73-be34-5aa99050efac"
+  },
+  {
+    "episodeId": "48886a6b-5b6b-4c22-8db0-e7faf9135409",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？",
+    "generatedAt": "2026-12-15T23:20:36.471127+08:00",
+    "fingerprint": "48886a6b-5b6b-4c22-8db0-e7faf9135409"
+  },
+  {
+    "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "爵士乐到底在听什么？feat. 徐之曈",
+    "generatedAt": "2026-12-15T23:20:36.471127+08:00",
+    "fingerprint": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+  },
+  {
+    "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP75: 别急着改银行卡密码：AI黑箱公关戏，看懂迭代哈希伪随机，数学格与量子换锁战",
     "generatedAt": "2026-12-12T18:57:10.853230+08:00",
     "fingerprint": "526f0106-7e65-5e73-be34-5aa99050efac"
   },
@@ -187,26 +208,5 @@
     "episodeTitle": "E259｜机械神教与反人性策略：华尔街量化巨头的AI之路",
     "generatedAt": "2026-11-26T11:28:12.690643+08:00",
     "fingerprint": "bc105fa7-23de-4c70-a338-6d70daf9aed1"
-  },
-  {
-    "episodeId": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7",
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "庄达菲《感，觉》：把生活里的小事，慢慢写成歌",
-    "generatedAt": "2026-11-26T11:28:12.690643+08:00",
-    "fingerprint": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7"
-  },
-  {
-    "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62",
-    "podcastName": "硅谷101",
-    "episodeTitle": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
-    "generatedAt": "2026-11-25T12:03:46.856886+08:00",
-    "fingerprint": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
-  },
-  {
-    "episodeId": "d2034bb1-ab37-5166-bda1-b748bbeec89e",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP72: 弗洛伊德：为什么罪疚感专杀老实人？多巴胺生理骗局与超我的黑社会保护费",
-    "generatedAt": "2026-11-25T12:03:46.856886+08:00",
-    "fingerprint": "d2034bb1-ab37-5166-bda1-b748bbeec89e"
   }
 ]

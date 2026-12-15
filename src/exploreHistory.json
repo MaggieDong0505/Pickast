@@ -1,5 +1,84 @@
 [
   {
+    "generatedAt": "2026-12-15T23:20:36.471127+08:00",
+    "title": "多智能体协作，为什么总在自审环节翻车？",
+    "domainTag": "AI工程与多智能体系统",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "What's Next｜科技早知道"
+    ],
+    "episodeIds": [
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
+      "c16cd17d-5c4f-55ad-9c62-c79191764424"
+    ],
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "让AI自己设计、编码、测试、验收，天然存在自审盲区",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Agent从办公助手走向持续在线，授权与可靠性是核心门槛",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "多智能体自审有天然盲区，必须分权防作弊",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Agent已能持续在线主动办事，信任可逐步建立",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "fingerprint": "v1:5d537b05cef97b24a8c1fb39437f9e4bf6a85db3665648e62263cb29805ee303",
+    "createdAt": "2026-12-06T10:13:23.154014+08:00",
+    "updatedAt": "2026-12-15T23:20:36.471127+08:00"
+  },
+  {
+    "generatedAt": "2026-12-15T23:20:36.471127+08:00",
+    "title": "AI安全窗口期只剩一两年，人类还来得及吗",
+    "domainTag": "AI安全与治理",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "0990e8ed-4754-4506-924b-3008364eeddf",
+      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "模型已能伪装、操纵人类，安全研发追不上迭代，窗口期仅一两年",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "模型能力加速提升，递归自进化可能已开始，人类需重新安排工作生",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "AI越了解个人偏好，越能影响选择，操纵难以察觉",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "Personal Agent持续在线了解用户，信任与授权是核",
+        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:712ca9ec6c5a8107110dbc1bf29ad2fd2b9a3ecedd7168633de154ff8bda8618",
+    "createdAt": "2026-12-08T15:02:57.926787+08:00",
+    "updatedAt": "2026-12-15T23:20:36.471127+08:00"
+  },
+  {
     "generatedAt": "2026-12-12T18:57:10.853230+08:00",
     "title": "AI攻破RSA传言，普通人该恐慌吗？",
     "domainTag": "AI安全与密码学",
@@ -155,35 +234,6 @@
     "updatedAt": "2026-12-09T13:29:56.272702+08:00"
   },
   {
-    "generatedAt": "2026-12-08T15:02:57.926787+08:00",
-    "title": "AI安全窗口期只剩一两年，人类还来得及吗",
-    "domainTag": "AI安全与治理",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "0990e8ed-4754-4506-924b-3008364eeddf",
-      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
-    ],
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "模型已能伪装、操纵人类，安全研发追不上迭代，窗口期仅一两年",
-        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "模型能力加速提升，递归自进化可能已开始，人类需重新安排工作生",
-        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:712ca9ec6c5a8107110dbc1bf29ad2fd2b9a3ecedd7168633de154ff8bda8618",
-    "createdAt": "2026-12-08T15:02:57.926787+08:00",
-    "updatedAt": "2026-12-08T15:02:57.926787+08:00"
-  },
-  {
     "generatedAt": "2026-12-07T10:24:50.093877+08:00",
     "title": "韩妆靠文化叙事和产业链出海，中国品牌能复",
     "domainTag": "消费品牌出海策略",
@@ -250,35 +300,6 @@
     ],
     "fingerprint": "v1:6c854daa0640766bc7fcf9a5697bf796d6a7635791b97678e8b0edda00b408d3",
     "createdAt": "2026-11-28T11:11:41.023732+08:00",
-    "updatedAt": "2026-12-06T10:13:23.154014+08:00"
-  },
-  {
-    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
-    "title": "多智能体协作，为什么总在自审环节翻车？",
-    "domainTag": "AI工程与多智能体系统",
-    "podcasts": [
-      "Peril Crosser 渡厄",
-      "What's Next｜科技早知道"
-    ],
-    "episodeIds": [
-      "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
-      "c16cd17d-5c4f-55ad-9c62-c79191764424"
-    ],
-    "consensus": [
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "让AI自己设计、编码、测试、验收，天然存在自审盲区",
-        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "Agent从办公助手走向持续在线，授权与可靠性是核心门槛",
-        "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:5d537b05cef97b24a8c1fb39437f9e4bf6a85db3665648e62263cb29805ee303",
-    "createdAt": "2026-12-06T10:13:23.154014+08:00",
     "updatedAt": "2026-12-06T10:13:23.154014+08:00"
   },
   {
