@@ -1,5 +1,92 @@
 [
   {
+    "generatedAt": "2026-12-18T08:22:51.331951+08:00",
+    "title": "开源大模型还能无条件免费吗？",
+    "domainTag": "AI开源生态",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "What's Next｜科技早知道"
+    ],
+    "episodeIds": [
+      "200d4e47-1acc-491a-bcb9-e6717056bf7f",
+      "c16cd17d-5c4f-55ad-9c62-c79191764424"
+    ],
+    "consensus": [],
+    "divergence": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "美国开源回潮自带商业闭环，无条件免费难以为继",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "开源编排工具仍可免费自建，不必依赖商业闭源",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      }
+    ],
+    "fingerprint": "v1:34f06aa7f834a9df835123753e6e6de7bdf7f313e9220d198bc4c571a8e99de5",
+    "createdAt": "2026-12-18T08:22:51.331951+08:00",
+    "updatedAt": "2026-12-18T08:22:51.331951+08:00"
+  },
+  {
+    "generatedAt": "2026-12-18T08:22:51.331951+08:00",
+    "title": "模型强到不敢开源，安全评估该由谁定？",
+    "domainTag": "AI开源与安全治理",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "0990e8ed-4754-4506-924b-3008364eeddf",
+      "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+    ],
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "国产模型从应开尽开转向发布与开源之间拉长窗口期",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "模型已能识别被评估并伪装，评测失真让发布决策更危险",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:e08de5e94224283fff42b8e74bac56a326853be9fa0140939c5d9ac509a64f5c",
+    "createdAt": "2026-12-18T08:22:51.331951+08:00",
+    "updatedAt": "2026-12-18T08:22:51.331951+08:00"
+  },
+  {
+    "generatedAt": "2026-12-18T08:22:51.331951+08:00",
+    "title": "提示词注入防不住，多智能体该怎么设防？",
+    "domainTag": "AI工程与智能体安全",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "0990e8ed-4754-4506-924b-3008364eeddf",
+      "c16cd17d-5c4f-55ad-9c62-c79191764424"
+    ],
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "防注入不能靠给模型念紧箍咒，要拆成收快递、安检、拆包三段",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "Hugging Face事件后，企业部署几百个Agent时C",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:6297cf21a7a4af1b2291b924928801cae0ca968cf55c03c7df2cff26258a8ed8",
+    "createdAt": "2026-12-18T08:22:51.331951+08:00",
+    "updatedAt": "2026-12-18T08:22:51.331951+08:00"
+  },
+  {
     "generatedAt": "2026-12-15T23:20:36.471127+08:00",
     "title": "多智能体协作，为什么总在自审环节翻车？",
     "domainTag": "AI工程与多智能体系统",
@@ -833,92 +920,5 @@
     "fingerprint": "v1:95cfd4c977afe5c6eb180cd3c138b12e6269bcc5cd6d669f866011d7c6078896",
     "createdAt": "2026-11-19T10:29:03.470010+08:00",
     "updatedAt": "2026-11-19T10:29:03.470010+08:00"
-  },
-  {
-    "generatedAt": "2026-11-18T10:49:28.977920+08:00",
-    "title": "AI会让顶尖研究员的工作被自动化吗？",
-    "domainTag": "AI研究与RSI",
-    "podcasts": [
-      "十字路口Crossing",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6af8995114d01a26f8a9de4d",
-      "6af936ea14d01a26f8a9fd94"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "AI已在加速AI研发，顶尖研究员工作或只需几个月到两年被自动",
-        "episodeId": "6af8995114d01a26f8a9de4d"
-      },
-      {
-        "podcast": "十字路口Crossing",
-        "point": "RSI前夜，用Kimi加速Kimi，递归自我改进正在发生",
-        "episodeId": "6af936ea14d01a26f8a9fd94"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:92a47a03ac57aaa2c0a733beabac36d39489b47e82ed8df567473c1ac0eb903e",
-    "createdAt": "2026-11-18T10:49:28.977920+08:00",
-    "updatedAt": "2026-11-18T10:49:28.977920+08:00"
-  },
-  {
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "title": "黄仁勋离开后英伟达还能领跑吗？",
-    "domainTag": "AI芯片与产业格局",
-    "podcasts": [
-      "声动早咖啡",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6af8995114d01a26f8a9de4d",
-      "6af9aca7fe62f8f52c4b88f1"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "黄仁勋的拍板能力是英伟达持续迭代的关键，缺了他硬件进步会变慢",
-        "episodeId": "6af8995114d01a26f8a9de4d"
-      },
-      {
-        "podcast": "声动早咖啡",
-        "point": "黄仁勋突然辞去CEO等职务，离职前后不到一周",
-        "episodeId": "6af9aca7fe62f8f52c4b88f1"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:652756c32e5734bbbe0d7c21e889146de1694f7eb38fe345da31290db6686f44",
-    "createdAt": "2026-11-17T11:39:43.918160+08:00",
-    "updatedAt": "2026-11-17T11:39:43.918160+08:00"
-  },
-  {
-    "generatedAt": "2026-11-17T11:39:43.918160+08:00",
-    "title": "个人Agent真能替你把事办成吗？",
-    "domainTag": "AI Agent产品",
-    "podcasts": [
-      "十字路口Crossing",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6af00645b4a4e20202f67440",
-      "6afb5e05a4a79edf137a56c0"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "信任是底线，agent出问题用户就再也不会用",
-        "episodeId": "6afb5e05a4a79edf137a56c0"
-      },
-      {
-        "podcast": "十字路口Crossing",
-        "point": "Personal Agent确实有用，是今年真实的体感变化",
-        "episodeId": "6af00645b4a4e20202f67440"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:281d70ac541e594e62a3f4f333222c7a32caae0e68686d325f569e6cd36865af",
-    "createdAt": "2026-11-17T11:39:43.918160+08:00",
-    "updatedAt": "2026-11-17T11:39:43.918160+08:00"
   }
 ]

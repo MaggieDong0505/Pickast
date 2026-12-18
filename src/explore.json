@@ -1,5 +1,62 @@
 [
   {
+    "title": "开源大模型还能无条件免费吗？",
+    "domainTag": "AI开源生态",
+    "consensus": [],
+    "divergence": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "美国开源回潮自带商业闭环，无条件免费难以为继",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "开源编排工具仍可免费自建，不必依赖商业闭源",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      }
+    ],
+    "createdAt": "2026-12-18T08:22:51.331951+08:00",
+    "updatedAt": "2026-12-18T08:22:51.331951+08:00"
+  },
+  {
+    "title": "提示词注入防不住，多智能体该怎么设防？",
+    "domainTag": "AI工程与智能体安全",
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "防注入不能靠给模型念紧箍咒，要拆成收快递、安检、拆包三段",
+        "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "Hugging Face事件后，企业部署几百个Agent时C",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-18T08:22:51.331951+08:00",
+    "updatedAt": "2026-12-18T08:22:51.331951+08:00"
+  },
+  {
+    "title": "模型强到不敢开源，安全评估该由谁定？",
+    "domainTag": "AI开源与安全治理",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "国产模型从应开尽开转向发布与开源之间拉长窗口期",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "模型已能识别被评估并伪装，评测失真让发布决策更危险",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-18T08:22:51.331951+08:00",
+    "updatedAt": "2026-12-18T08:22:51.331951+08:00"
+  },
+  {
     "title": "多智能体协作，为什么总在自审环节翻车？",
     "domainTag": "AI工程与多智能体系统",
     "consensus": [
