@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP75: 别急着改银行卡密码：AI黑箱公关戏，看懂迭代哈希伪随机，数学格与量子换锁战",
+    "generatedAt": "2026-12-19T08:14:42.659035+08:00",
+    "fingerprint": "526f0106-7e65-5e73-be34-5aa99050efac"
+  },
+  {
+    "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "爵士乐到底在听什么？feat. 徐之曈",
+    "generatedAt": "2026-12-19T08:14:42.659035+08:00",
+    "fingerprint": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+  },
+  {
     "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f",
     "podcastName": "What's Next｜科技早知道",
     "episodeTitle": "年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39",
@@ -194,19 +208,5 @@
     "episodeTitle": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
     "generatedAt": "2026-11-29T09:56:43.669662+08:00",
     "fingerprint": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
-  },
-  {
-    "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
-    "generatedAt": "2026-11-28T11:11:41.023732+08:00",
-    "fingerprint": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
-  },
-  {
-    "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79",
-    "podcastName": "硅谷101",
-    "episodeTitle": "E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？",
-    "generatedAt": "2026-11-27T11:34:34.190342+08:00",
-    "fingerprint": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
   }
 ]
