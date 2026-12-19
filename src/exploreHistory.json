@@ -1,5 +1,102 @@
 [
   {
+    "generatedAt": "2026-12-20T07:48:21.604344+08:00",
+    "title": "AI攻破RSA传言，普通人该恐慌吗？",
+    "domainTag": "AI安全与密码学",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "0990e8ed-4754-4506-924b-3008364eeddf",
+      "526f0106-7e65-5e73-be34-5aa99050efac"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "传言夸大，Anthropic成果仍停留在理论阶段，离现实尚远",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "普通人账号安全与底层抗量子换锁是两码事，不必急着改密码",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "RSA-2048被攻破是传言，Anthropic论文仍停留在",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "普通人账号安全与2027抗量子换锁是两码事，不必急着改密码",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:f0b690c86058eab407b3810f4fbc1c3563ecf1712d21c3f34b548573783a7ee1",
+    "createdAt": "2026-12-12T18:57:10.853230+08:00",
+    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
+  },
+  {
+    "generatedAt": "2026-12-20T07:48:21.604344+08:00",
+    "title": "运动是解压，还是另一种内卷？",
+    "domainTag": "心理健康与运动",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "What's Next｜科技早知道"
+    ],
+    "episodeIds": [
+      "186504cc-a59f-571e-a7c2-19bfc86612f7",
+      "48886a6b-5b6b-4c22-8db0-e7faf9135409"
+    ],
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "运动带来的可控性与正反馈能帮人重获掌控感，是应对压力的长期投",
+        "episodeId": "48886a6b-5b6b-4c22-8db0-e7faf9135409"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "把乐理练成手感、用简单和弦获得即时反馈，降低门槛比追求指标更",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:530f7fcfa7aa21850a30c5d5a9942e270f34387613cbbb6efe879adfb4754194",
+    "createdAt": "2026-12-20T07:48:21.604344+08:00",
+    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
+  },
+  {
+    "generatedAt": "2026-12-20T07:48:21.604344+08:00",
+    "title": "听爵士乐，到底在听什么？",
+    "domainTag": "音乐欣赏与乐理",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "Vibration 歪波音室"
+    ],
+    "episodeIds": [
+      "186504cc-a59f-571e-a7c2-19bfc86612f7",
+      "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+    ],
+    "consensus": [
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "听爵士乐像听别人开会，乐手围绕主题轮流发言、彼此回应",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "旋律只是外衣，和弦进行才是歌曲共同的骨骼底盘",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:0cdacbddeccf2d98cca8558fcb305b80022a843ff25001c685061bf5a17d485b",
+    "createdAt": "2026-12-20T07:48:21.604344+08:00",
+    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
+  },
+  {
     "generatedAt": "2026-12-18T08:22:51.331951+08:00",
     "title": "开源大模型还能无条件免费吗？",
     "domainTag": "AI开源生态",
@@ -164,35 +261,6 @@
     "fingerprint": "v1:712ca9ec6c5a8107110dbc1bf29ad2fd2b9a3ecedd7168633de154ff8bda8618",
     "createdAt": "2026-12-08T15:02:57.926787+08:00",
     "updatedAt": "2026-12-15T23:20:36.471127+08:00"
-  },
-  {
-    "generatedAt": "2026-12-12T18:57:10.853230+08:00",
-    "title": "AI攻破RSA传言，普通人该恐慌吗？",
-    "domainTag": "AI安全与密码学",
-    "podcasts": [
-      "Peril Crosser 渡厄",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "0990e8ed-4754-4506-924b-3008364eeddf",
-      "526f0106-7e65-5e73-be34-5aa99050efac"
-    ],
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "传言夸大，Anthropic成果仍停留在理论阶段，离现实尚远",
-        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
-      },
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "普通人账号安全与底层抗量子换锁是两码事，不必急着改密码",
-        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:f0b690c86058eab407b3810f4fbc1c3563ecf1712d21c3f34b548573783a7ee1",
-    "createdAt": "2026-12-12T18:57:10.853230+08:00",
-    "updatedAt": "2026-12-12T18:57:10.853230+08:00"
   },
   {
     "generatedAt": "2026-12-12T18:57:10.853230+08:00",
@@ -860,64 +928,6 @@
     ],
     "divergence": [],
     "fingerprint": "v1:dc9bb94444cbb02f16cd63a9abea1f78071a9ec93181833c042fae3843666275",
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
-  },
-  {
-    "generatedAt": "2026-11-19T10:29:03.470010+08:00",
-    "title": "AI时代线下社群为什么反而更重要？",
-    "domainTag": "AI与社群连接",
-    "podcasts": [
-      "思文，败类",
-      "贝望录"
-    ],
-    "episodeIds": [
-      "6af04a865b7c4709bfe2dcff",
-      "6afb0f7bfe62f8f52c4c299b"
-    ],
-    "consensus": [
-      {
-        "podcast": "贝望录",
-        "point": "真实思考、判断与信任仍需人与线下共同完成",
-        "episodeId": "6afb0f7bfe62f8f52c4c299b"
-      },
-      {
-        "podcast": "思文，败类",
-        "point": "AI聊天无法取代线下真实朋友带来的力量",
-        "episodeId": "6af04a865b7c4709bfe2dcff"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:ada74ac1a9fe5ed0caca25b4dfd02d512b21729e7041481af070944da38eca6e",
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
-  },
-  {
-    "generatedAt": "2026-11-19T10:29:03.470010+08:00",
-    "title": "AI让工作变多还是让人更累？",
-    "domainTag": "AI与工作强度",
-    "podcasts": [
-      "跨国串门儿计划",
-      "跨域请求"
-    ],
-    "episodeIds": [
-      "6af6c7153caef3b52f553332",
-      "6af8a6ea3caef3b52f55c2c7"
-    ],
-    "consensus": [
-      {
-        "podcast": "跨域请求",
-        "point": "效率提高的同时工作内容和强度也变高",
-        "episodeId": "6af6c7153caef3b52f553332"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "coding agent提高产出后人们会做更多探索",
-        "episodeId": "6af8a6ea3caef3b52f55c2c7"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:95cfd4c977afe5c6eb180cd3c138b12e6269bcc5cd6d669f866011d7c6078896",
     "createdAt": "2026-11-19T10:29:03.470010+08:00",
     "updatedAt": "2026-11-19T10:29:03.470010+08:00"
   }

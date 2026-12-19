@@ -1,5 +1,72 @@
 [
   {
+    "title": "AI攻破RSA传言，普通人该恐慌吗？",
+    "domainTag": "AI安全与密码学",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "传言夸大，Anthropic成果仍停留在理论阶段，离现实尚远",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "普通人账号安全与底层抗量子换锁是两码事，不必急着改密码",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "RSA-2048被攻破是传言，Anthropic论文仍停留在",
+        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "普通人账号安全与2027抗量子换锁是两码事，不必急着改密码",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-12T18:57:10.853230+08:00",
+    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
+  },
+  {
+    "title": "听爵士乐，到底在听什么？",
+    "domainTag": "音乐欣赏与乐理",
+    "consensus": [
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "听爵士乐像听别人开会，乐手围绕主题轮流发言、彼此回应",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "旋律只是外衣，和弦进行才是歌曲共同的骨骼底盘",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-20T07:48:21.604344+08:00",
+    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
+  },
+  {
+    "title": "运动是解压，还是另一种内卷？",
+    "domainTag": "心理健康与运动",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "运动带来的可控性与正反馈能帮人重获掌控感，是应对压力的长期投",
+        "episodeId": "48886a6b-5b6b-4c22-8db0-e7faf9135409"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "把乐理练成手感、用简单和弦获得即时反馈，降低门槛比追求指标更",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-20T07:48:21.604344+08:00",
+    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
+  },
+  {
     "title": "开源大模型还能无条件免费吗？",
     "domainTag": "AI开源生态",
     "consensus": [],
@@ -127,25 +194,6 @@
       {
         "podcast": "Peril Crosser 渡厄",
         "point": "AI与形式化证明啃下难题，但存在翻译失真与理解陷阱",
-        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-12-12T18:57:10.853230+08:00",
-    "updatedAt": "2026-12-12T18:57:10.853230+08:00"
-  },
-  {
-    "title": "AI攻破RSA传言，普通人该恐慌吗？",
-    "domainTag": "AI安全与密码学",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "传言夸大，Anthropic成果仍停留在理论阶段，离现实尚远",
-        "episodeId": "0990e8ed-4754-4506-924b-3008364eeddf"
-      },
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "普通人账号安全与底层抗量子换锁是两码事，不必急着改密码",
         "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
       }
     ],

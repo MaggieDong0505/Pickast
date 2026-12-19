@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP76: 脱光了都是和弦状态机：零独奏手速实弹和弦情绪，再看两千年十二平均律Bug史",
+    "generatedAt": "2026-12-20T07:48:21.604344+08:00",
+    "fingerprint": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+  },
+  {
     "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP75: 别急着改银行卡密码：AI黑箱公关戏，看懂迭代哈希伪随机，数学格与量子换锁战",
@@ -201,12 +208,5 @@
     "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
     "generatedAt": "2026-11-29T09:56:43.669662+08:00",
     "fingerprint": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589"
-  },
-  {
-    "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62",
-    "podcastName": "硅谷101",
-    "episodeTitle": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
-    "generatedAt": "2026-11-29T09:56:43.669662+08:00",
-    "fingerprint": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
   }
 ]
