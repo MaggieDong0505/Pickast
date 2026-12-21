@@ -1,5 +1,24 @@
 [
   {
+    "title": "通用模型会吃掉垂直模型吗？",
+    "domainTag": "AI模型与产业格局",
+    "consensus": [],
+    "divergence": [
+      {
+        "podcast": "硅谷101",
+        "point": "语言模型正在吃掉一切，垂直模型和专业软件可能失去存在必要",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "开源生态仍靠小尺寸、差异化赛道与垂直数据know-how立足",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      }
+    ],
+    "createdAt": "2026-12-21T08:19:55.903596+08:00",
+    "updatedAt": "2026-12-21T08:19:55.903596+08:00"
+  },
+  {
     "title": "AI攻破RSA传言，普通人该恐慌吗？",
     "domainTag": "AI安全与密码学",
     "consensus": [
@@ -594,25 +613,6 @@
     "updatedAt": "2026-11-20T10:12:08.993754+08:00"
   },
   {
-    "title": "AI时代线下社群为什么反而更重要？",
-    "domainTag": "AI与社群连接",
-    "consensus": [
-      {
-        "podcast": "贝望录",
-        "point": "真实思考、判断与信任仍需人与线下共同完成",
-        "episodeId": "6afb0f7bfe62f8f52c4c299b"
-      },
-      {
-        "podcast": "思文，败类",
-        "point": "AI聊天无法取代线下真实朋友带来的力量",
-        "episodeId": "6af04a865b7c4709bfe2dcff"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
-  },
-  {
     "title": "AI研发AI，人类研究员还剩什么价值？",
     "domainTag": "AI研究与RSI",
     "consensus": [
@@ -625,25 +625,6 @@
         "podcast": "跨国串门儿计划",
         "point": "AI已在加速AI研发，顶尖研究员工作或两年内自动化",
         "episodeId": "6af8995114d01a26f8a9de4d"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
-  },
-  {
-    "title": "AI让工作变多还是让人更累？",
-    "domainTag": "AI与工作强度",
-    "consensus": [
-      {
-        "podcast": "跨域请求",
-        "point": "效率提高的同时工作内容和强度也变高",
-        "episodeId": "6af6c7153caef3b52f553332"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "coding agent提高产出后人们会做更多探索",
-        "episodeId": "6af8a6ea3caef3b52f55c2c7"
       }
     ],
     "divergence": [],

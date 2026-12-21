@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "828bcc52-5523-4473-81b9-b35074967be7",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+    "generatedAt": "2026-12-21T08:19:55.903596+08:00",
+    "fingerprint": "828bcc52-5523-4473-81b9-b35074967be7"
+  },
+  {
+    "episodeId": "cf94b713-8fb1-4ded-9082-6768cfca1593",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
+    "generatedAt": "2026-12-21T08:19:55.903596+08:00",
+    "fingerprint": "cf94b713-8fb1-4ded-9082-6768cfca1593"
+  },
+  {
     "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP76: 脱光了都是和弦状态机：零独奏手速实弹和弦情绪，再看两千年十二平均律Bug史",
@@ -194,19 +208,5 @@
     "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
     "generatedAt": "2026-11-30T10:35:12.719938+08:00",
     "fingerprint": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
-  },
-  {
-    "episodeId": "27157990-ab84-4b1b-b9d7-541acf1a38bc",
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！",
-    "generatedAt": "2026-11-30T10:35:12.719938+08:00",
-    "fingerprint": "27157990-ab84-4b1b-b9d7-541acf1a38bc"
-  },
-  {
-    "episodeId": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
-    "generatedAt": "2026-11-29T09:56:43.669662+08:00",
-    "fingerprint": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589"
   }
 ]

@@ -1,5 +1,34 @@
 [
   {
+    "generatedAt": "2026-12-21T08:19:55.903596+08:00",
+    "title": "通用模型会吃掉垂直模型吗？",
+    "domainTag": "AI模型与产业格局",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "200d4e47-1acc-491a-bcb9-e6717056bf7f",
+      "828bcc52-5523-4473-81b9-b35074967be7"
+    ],
+    "consensus": [],
+    "divergence": [
+      {
+        "podcast": "硅谷101",
+        "point": "语言模型正在吃掉一切，垂直模型和专业软件可能失去存在必要",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "开源生态仍靠小尺寸、差异化赛道与垂直数据know-how立足",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      }
+    ],
+    "fingerprint": "v1:fe3ae73164608587e20632fb9fdb5cdc479108bf4153474a1566e82eb9a3d898",
+    "createdAt": "2026-12-21T08:19:55.903596+08:00",
+    "updatedAt": "2026-12-21T08:19:55.903596+08:00"
+  },
+  {
     "generatedAt": "2026-12-20T07:48:21.604344+08:00",
     "title": "AI攻破RSA传言，普通人该恐慌吗？",
     "domainTag": "AI安全与密码学",
@@ -899,35 +928,6 @@
     ],
     "divergence": [],
     "fingerprint": "v1:f92a2bf51ab1991d1eb0a4935fbd709afe556963d9b5df26cb52731340aff279",
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
-  },
-  {
-    "generatedAt": "2026-11-19T10:29:03.470010+08:00",
-    "title": "AI研发AI，人类研究员还剩什么价值？",
-    "domainTag": "AI研究与RSI",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "跨国串门儿计划"
-    ],
-    "episodeIds": [
-      "6af8995114d01a26f8a9de4d",
-      "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-    ],
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "人类仍负责定方向、优化目标和资源约束",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "AI已在加速AI研发，顶尖研究员工作或两年内自动化",
-        "episodeId": "6af8995114d01a26f8a9de4d"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:dc9bb94444cbb02f16cd63a9abea1f78071a9ec93181833c042fae3843666275",
     "createdAt": "2026-11-19T10:29:03.470010+08:00",
     "updatedAt": "2026-11-19T10:29:03.470010+08:00"
   }
