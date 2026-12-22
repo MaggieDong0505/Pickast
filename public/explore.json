@@ -1,5 +1,43 @@
 [
   {
+    "title": "AI工具能替代跨境卖家的核心能力吗？",
+    "domainTag": "跨境电商与AI应用",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI能替代初级美工、剪辑与运营助理，但替代不了洞察各国需求与",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡，需学会与它共处",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-22T10:37:17.389082+08:00",
+    "updatedAt": "2026-12-22T10:37:17.389082+08:00"
+  },
+  {
+    "title": "和弦进行才是流行金曲的隐藏骨架吗？",
+    "domainTag": "音乐欣赏与乐理",
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "旋律是衣裳，和弦进行才是金曲串烧的骨骼底盘",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "《浮躁》用散点透视与无词吟唱，靠结构而非歌词成立",
+        "episodeId": "cf94b713-8fb1-4ded-9082-6768cfca1593"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-22T10:37:17.389082+08:00",
+    "updatedAt": "2026-12-22T10:37:17.389082+08:00"
+  },
+  {
     "title": "通用模型会吃掉垂直模型吗？",
     "domainTag": "AI模型与产业格局",
     "consensus": [],
@@ -611,25 +649,6 @@
     "divergence": [],
     "createdAt": "2026-11-20T10:12:08.993754+08:00",
     "updatedAt": "2026-11-20T10:12:08.993754+08:00"
-  },
-  {
-    "title": "AI研发AI，人类研究员还剩什么价值？",
-    "domainTag": "AI研究与RSI",
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "人类仍负责定方向、优化目标和资源约束",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-      },
-      {
-        "podcast": "跨国串门儿计划",
-        "point": "AI已在加速AI研发，顶尖研究员工作或两年内自动化",
-        "episodeId": "6af8995114d01a26f8a9de4d"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
   },
   {
     "title": "通用Agent会吃掉垂直Agent的生存",
