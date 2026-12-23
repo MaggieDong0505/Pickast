@@ -1,5 +1,24 @@
 [
   {
+    "title": "AI做数学证明，离真正可靠还有多远？",
+    "domainTag": "AI与数学推理",
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "大模型与形式化证明编译器合体啃下埃尔德什公开难题",
+        "episodeId": "526f0106-7e65-5e73-be34-5aa99050efac"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "Astra展示算力暴力美学，但AI验证难题仍待解",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-23T09:13:16.095795+08:00",
+    "updatedAt": "2026-12-23T09:13:16.095795+08:00"
+  },
+  {
     "title": "AI工具能替代跨境卖家的核心能力吗？",
     "domainTag": "跨境电商与AI应用",
     "consensus": [
@@ -630,43 +649,5 @@
     "divergence": [],
     "createdAt": "2026-11-23T09:30:36.477828+08:00",
     "updatedAt": "2026-11-23T09:30:36.477828+08:00"
-  },
-  {
-    "title": "封闭式加速器真能催出创业奇迹吗？",
-    "domainTag": "创业孵化与加速器",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "HF0用修道院式减法与信念感氛围帮创业者聚焦核心目标",
-        "episodeId": "f6618818-b288-4798-bab8-d60d77c70aff"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "垂直Agent创业需建立持续迭代的反馈闭环而非依赖单一模型",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-20T10:12:08.993754+08:00",
-    "updatedAt": "2026-11-20T10:12:08.993754+08:00"
-  },
-  {
-    "title": "通用Agent会吃掉垂直Agent的生存",
-    "domainTag": "AI Agent产品格局",
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "通用与垂直Agent分工协作，垂直在复杂服务有空间",
-        "episodeId": "7b500b8f-cfde-4da1-9559-8128adcea8f6"
-      },
-      {
-        "podcast": "42章经",
-        "point": "To C通用Agent是平台机会，To B垂直Agent另有",
-        "episodeId": "6af6678d14d01a26f8a916f6"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-19T10:29:03.470010+08:00",
-    "updatedAt": "2026-11-19T10:29:03.470010+08:00"
   }
 ]

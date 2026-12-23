@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP76: 脱光了都是和弦状态机：零独奏手速实弹和弦情绪，再看两千年十二平均律Bug史",
+    "generatedAt": "2026-12-23T09:13:16.095795+08:00",
+    "fingerprint": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+  },
+  {
     "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f",
     "podcastName": "What's Next｜科技早知道",
     "episodeTitle": "年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39",
@@ -201,12 +208,5 @@
     "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
     "generatedAt": "2026-12-03T00:41:34.863761+08:00",
     "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
-  },
-  {
-    "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08",
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37",
-    "generatedAt": "2026-12-01T17:48:41.109335+08:00",
-    "fingerprint": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
   }
 ]
