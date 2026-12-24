@@ -8,34 +8,82 @@
 import { BriefingCardData } from './types';
 
 export const initialData: BriefingCardData = {
-  "dateStr": "2026.12.23",
-  "chinaDateStr": "星期三 / WEDNESDAY",
+  "dateStr": "2026.12.24",
+  "chinaDateStr": "星期四 / THURSDAY",
   "title": "今天最值得听 • TODAY'S VOICE",
-  "issueNo": "精选 1 条",
+  "issueNo": "精选 2 条",
   "mainEpisode": {
-    "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP76: 脱光了都是和弦状态机：零独奏手速实弹和弦情绪，再看两千年十二平均律Bug史",
-    "description": "以前听歌全靠玄学，有的舒心平静，有的莫名振奋甚至听出史诗感。直到刷到音乐制作人拿几个和弦把几十首金曲串成一条龙，才突然看懂背后的机关：旋律只是穿在外头的花衣裳，和弦进行才是脱光了进澡堂子之后一模一样的骨骼底盘。这一期，我这个独奏水平为零的门外汉架起蓝牙键盘连着自己做的练琴应用Keydex，只按最简单的柱式和弦，带你从耳朵直觉出发拆解音乐底层的物理共振与状态机代码。\n\n想直接找本期演示同款App，可以在App Store搜索Keydex，或直达下载：https://apps.apple.com/cn/app/keydex-piano-trainer/id6843662064\n\n本期主要内容包括：\n\n澡堂子骨骼悟道与和弦串烧真相：为什么古巨基的劲歌金曲和情歌王能把几十首副歌无缝焊在一块儿，从外行听热闹到看懂旋律衣裳与和弦骨骼\n为什么有的音舒坦，有的音像蚊子打架：从料理鼠王联觉聊到亥姆霍兹泛音与拍频物理，现场实弹听懂纯五度与小二度车祸，一指切换大三和弦4比5比6与小三和弦10比12比15的情绪变脸，以及挂留音如何充当灵魂辣椒面\n状态机，三全音辟谣与金曲祖传骨架：五度圈与音阶安全沙盒，厘清手滑隔壁键与隔了半个八度的魔鬼三全音，辟谣教皇敕令，拆解主和弦，下属和弦与属七和弦的憋尿悬停机制，现场对比林俊杰愿与愁G大调456阻碍终止的史诗感，揭秘卡农进行转位下楼梯低音线与1645，6415，4536251流行密码\n两千年数学补丁压缩史：为什么3的12次方永远追不上2的19次方留下23点46音分漏洞，从毕达哥拉斯铁匠铺辟谣，曾侯乙编钟与三分损益，到西汉京房惨遭祭天，欧洲狼音程，明代世子朱载堉让爵手搓十二平均律，顺带替巴赫良律平反百年误译\n三天重写合成器固件与Keydex：从M-VAVE FM-1开源固件PERILCROSSER FM-1到我自己开发上线的练琴应用Keydex，最后抛出2026年底AI作曲风暴下的下期悬念\n\n听完想亲手按两下？试试我做的Keydex\n如果你也烦了掉彩条打地鼠软件，一关屏幕脑子还是空白，可以试试我在节目里边按边讲的iPhone和iPad练琴应用Keydex Piano Trainer（iOS 17及以上，中国区与美区App Store均已上架）。\n\n免费下载，买断不订阅：零账号，零广告，零追踪，纯本地离线运行；进阶功能Keydex Pro一次性买断永久解锁，没有按月扣费套路。\n插线蓝牙麦克风都能用：支持USB和蓝牙MIDI键盘；只有原声钢琴也没关系，开内置麦克风校准一下照样实时判音，还自带节拍器与原声钢琴音色。\n把乐理练成手感：覆盖27种音阶与调式（带五线谱，指法和实时错音提示），三和弦与七和弦琶音，常用流行与爵士和弦进行（支持自建8小节练习），实时和弦识别，以及跨1至3个八度的读谱与即兴练习线。目前还在持续迭代，双手配合等新模块正在陆续打磨更新。\n下载地址（App Store搜索Keydex）：https://apps.apple.com/cn/app/keydex-piano-trainer/id6843662064\n产品主页与使用说明：https://perilcrosser.com/keydex/\n\n如果你刚好在学琴，或者想顺手支持一下独立开发，欢迎下载试玩，觉得好用留条评价或买断Pro就是最大鼓励。\n\n本期提及开源项目与个人主页：\n\nPERILCROSSER FM-1开源固件仓库：https://github.com/PerilCrosser/perilcrosser-fm1\n固件项目说明页：https://perilcrosser.github.io/perilcrosser-fm1/\n个人主页：https://www.perilcrosser.com\n\nBackground music from YouTube Audio Library.",
-    "publishedAt": "2026-12-19T01:03:00+00:00",
-    "rssUrl": "https://perilcrosser.com/feed/podcast/",
-    "coverImageUrl": "https://zh.perilcrosser.com/images/Peril_Crosser_Du_E_3000x3000.jpg",
-    "coverText": "Pe",
+    "episodeId": "828bcc52-5523-4473-81b9-b35074967be7",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+    "description": "12月11日，OpenAI发布新旗舰模型GPT-6.3 Astra，随后一批实测视频迅速刷屏：Astra把碎纸机里的纸拼了回去，只看笔杆的晃动就能猜出写了什么字，几乎每一条都在展示算力的暴力美学。\n\n三天后，12月14日，OpenAI又推出了Skydive——一个看着你的屏幕、听你说话、替你操作电脑的Agent，操作响应速度提升至原来的17～26倍。Altman认为它给人机交互带来的革命性改变，堪比2007年苹果的多点触控屏幕。\n\n本期节目录制于12月17日，嘉宾还处于“震惊瘫坐”的状态中，却已迅速在电脑前铺好了床，沉浸式研究Computer Use的新用法，并且尝试复刻Skydive，找到它低延迟的秘密。\n\n我们一起聊聊：当AI用电脑比我们人还快的时候，鼠标键盘还有用吗？通用的语言模型是不是正在吃掉一切？当它能操作机器人、用代码生成视频、做CAD和电路板设计，垂直模型和专业软件还有存在的必要吗？当AI能力呈指数跃迁，而人的理解与部署仍在缓慢爬坡，我们究竟该如何与它共处？\n\n【主播】\n\n泓君，硅谷101创始人，播客主理人\n\n【嘉宾】\n\n黄东旭，Llama Ventures合伙人，PingCAP CTO&co-founder\n\nHenry Yin，MoE Capital 创始合伙人\n\n【你将听到】\n\n01:28 千问办公，让工作更聪明\n\nSkydive带来的交互新体验\n\n02:39 “震惊瘫坐”：速度提升17-26倍，改口前已完成操作\n\n05:13 解锁新用法：论文标注、漫画翻译、游戏陪练\n\n09:48 架构拆解：中等模型，非文本decoder与全双工流式推理\n\n15:06 OpenAI低延迟“三连击”：GPT Live、Dots、Skydive\n\n18:49 用爽就要让渡隐私？本地权限、代码库风波与微信“自曝”防线\n\n22:26 从Skydive平行产品看OpenAI的组织进化\n\n24:01 以剪音频为例，选择Computer Use还是Coding\n\n具身智能与物理世界\n\n28:10 大力出奇迹之后，机器人不需要专属大脑了？\n\n33:52 通用模型冲击下，投资人眼中的具身投资还剩什么？\n\n35:33 具身数据生意：海量第一视角，不如高质量边缘案例\n\n40:12 后训练权重上升，投资标准转向“部署闭环”\n\n语言模型吃掉一切？\n\n42:27 GPT-6.3 Astra算力暴力美学：碎纸复原、破解马赛克\n\n46:33 拆解Astra 6.3能力：多模态理解、视频、Agentic和搜索\n\n48:52 代码生成视频 vs Diffusion model：可控性赢了但“恐怖谷”仍在\n\n53:32 语言模型在吃掉一切，世界模型只是副产品？\n\n57:43 创业机会：广告短片先吃红利，游戏公司或将爆发\n\n01:02:24 从代码到CAD：工业设计会走程序员的老路吗？\n\n2026年终盘点\n\n01:05:28 AI验证难题，或催生保险新业务\n\n01:09:58 Astra 6.2“不说人话”，是为了和一万个Agent说话？\n\n01:11:38 预训练速度一直缩短，后训练研究员追不上了\n\n01:13:31 从订阅基本盘到企业流水：OpenAI的万亿估值怎么算？\n\n01:19:13 AI接管人类工作后的三套剧本\n\n01:21:07 开源会成为对抗智能垄断的底牌吗？\n\n01:24:05 创业机会：网络安全风险与未解的对齐\n\n01:26:57 2026 AI大事件回顾\n\n【本期节目由千问办公特别支持】\n\n千问办公是为工作而生的一站式AI办公平台，将AI能力放进你的桌面。从一个人做事，到一群人合作，再到AI与人协作，我们的工作方式在不断变化。千问办公愿和你一起，共同探索新的职场未来。\n\n【相关阅读和名词解释】\n\n往期节目：E256｜Agent、机器人与制药，谁先被GPT-6 Astra改写？\n\nAI 10X acceleration in 2027 - Elad Gil\n\n困惑度与智能 - Jakub Pachocki\n\nMoE Capital：一家位于硅谷的早期基金，主要投资AI基础设施、数据、机器人和AI for Science。取名“MoE (Mixture of Experts)”是因为他们有多位来自前沿AI实验室的研究员做个人LP和顾问。\n\nLlama Ventures：硅谷早期创投机构，由创业者创立，在运作上深度融入AI原生流程。机构重点支持最早期的技术型创始人，投资方向涵盖AI基础设施、智能体应用、AI硬件以及研究驱动型创新。\n\n全双工流式推理：指模型与交互端在同一时间窗口内双向持续收发信息，而不是传统“一问一答、等整段生成完再返回”的半双工请求-响应模式。在语音、视频或桌面操控场景中，系统可以边看画面/边听指令、边做局部反馈或打断纠偏，同时在架构上常配合“快慢双层”或大小模型路由：轻量前端负责低延迟接话与动作，重型模型在后台异步推理并回插上下文，从而把体感延迟压到接近自然人机协作。\n\nSystem 0 / System 1 / System 2 ：具身智能与机器人控制按响应频率和抽象层级划分的三层架构，灵感来自认知科学的“快慢思考”。\n\nSystem 2 是慢速高层规划与推理层（分钟级任务拆解、目标理解与异常恢复）；\nSystem 1 是中速技能与运动生成层（把感知映射到抓取、移动等连续动作或手部目标）；\nSystem 0 是高速底层执行层（百赫兹到千赫兹级的关节力矩、平衡与接触控制，更偏“小脑”或反射）。\n\n【新播客：消费101】\n\n《消费101》是《硅谷101》团队新开设的消费垂类节目，由资深消费记者&研究员麻花担任主播，是一档提供有趣、有料、有用的消费行业观察与品牌解读的播客。每周更新，欢迎关注！\n\n【监制】\n\n泓君\n\n【后期】\n\nAmei\n\n【运营】\n\n朱婕\n\n【BGM】\n\nTrace - Lennon Hutton\n\nRadar Focus - Blue Saga\n\nFlickering Torches - Christian Andersen\n\nVideo Knights - Sebastian Winskog\n\nNow or Never - Mizlo\n\n【在这里找到我们】\n\n公众号：硅谷101\n\n收听渠道：Apple Podcast｜Spotify｜小宇宙｜喜马拉雅｜蜻蜓FM｜荔枝FM｜网易云音乐｜QQ音乐\n\n其他平台：YouTube｜Bilibili 搜索「硅谷101播客」\n\n联系我们：podcast@sv101.net\nSpecial Guests: Henry Yin and 黄东旭.",
+    "publishedAt": "2026-12-20T23:00:00+00:00",
+    "rssUrl": "https://feeds.fireside.fm/sv101/rss",
+    "coverImageUrl": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/f/f0f20376-8faf-4940-b920-84af6c734e2d/cover.jpg?v=6",
+    "coverText": "硅谷",
     "coverBg": "bg-[#18181B]",
     "coverTextColor": "text-amber-50",
-    "whyRecommended": "聚焦以前听歌全靠玄学，有的舒心平静，有的莫名，适合想快速判断这期是否值得听的人。",
+    "whyRecommended": "适合关注AI前沿的听众,用Skydive与Astra实测拆解通用模型是否吃掉垂直领域。",
     "viewpoints": [
-      "以前听歌全靠玄学，有的舒心平静，有的莫名振奋甚至听出史诗感。直到刷到音乐制作人拿几个和弦把几十首金曲串成一条龙，才突然看懂背后的机关：旋律只是穿在外头的花衣裳，和弦进行才是脱光了进澡堂子之后一模一样的骨骼底盘。这一期，我这个独奏水平为零的门外汉架起蓝牙键盘连着自己做的练琴应用Keydex，只按最简单的柱式和弦，带你从耳朵直觉出发拆解音乐底层的物理共振与状态机代码。",
-      "想直接找本期演示同款App，可以在App Store搜索Keydex，或直达下载：https://apps.apple.com/cn/app/keydex-piano-trainer/id6843662064",
-      "澡堂子骨骼悟道与和弦串烧真相：为什么古巨基的劲歌金曲和情歌王能把几十首副歌无缝焊在一块儿，从外行听热闹到看懂旋律衣裳与和弦骨骼"
+      "Skydive操作响应速度提升17至26倍,Altman称堪比多点触控",
+      "嘉宾拆解低延迟架构:中等模型、非文本decoder与全双工流式推理",
+      "讨论通用模型冲击下具身投资与垂直模型是否还有必要"
     ],
-    "goldenQuotes": [],
-    "triageTag": "🚶边走边听｜主线清楚好进入",
-    "href": "https://zh.perilcrosser.com/episodes/ep76/",
-    "whyRecommend": "聚焦以前听歌全靠玄学，有的舒心平静，有的莫名，适合想快速判断这期是否值得听的人。",
-    "goldenQuote": "聚焦以前听歌全靠玄学，有的舒心平静，有的莫名，适合想快速判断这期是否值得听的人。",
-    "topicTag": "🚶边走边听｜主线清楚好进入"
+    "goldenQuotes": [
+      {
+        "quote": "当AI用电脑比我们人还快的时候，鼠标键盘还有用吗？",
+        "source": "来自本期 shownote",
+        "source_note": "来自本期 shownote"
+      },
+      {
+        "quote": "通用的语言模型是不是正在吃掉一切？",
+        "source": "来自本期 shownote",
+        "source_note": "来自本期 shownote"
+      },
+      {
+        "quote": "当AI能力呈指数跃迁，而人的理解与部署仍在缓慢爬坡，我们究竟该如何与它共处？",
+        "source": "来自本期 shownote",
+        "source_note": "来自本期 shownote"
+      }
+    ],
+    "triageTag": "📖值得精听｜Skydive低延迟架构拆解",
+    "href": "https://sv101.fireside.fm/279",
+    "whyRecommend": "适合关注AI前沿的听众,用Skydive与Astra实测拆解通用模型是否吃掉垂直领域。",
+    "goldenQuote": "当AI用电脑比我们人还快的时候，鼠标键盘还有用吗？",
+    "topicTag": "📖值得精听｜Skydive低延迟架构拆解"
   },
-  "backupEpisodes": [],
+  "backupEpisodes": [
+    {
+      "episodeId": "cf94b713-8fb1-4ded-9082-6768cfca1593",
+      "podcastName": "Vibration 歪波音室",
+      "episodeTitle": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
+      "description": "早在八九月份，我就决定今年最后一期神专系列，要做王菲的《浮躁》。没想到，最近她却无预警发了新 EP《是名王菲》，着实让我惊喜了一把，自恋以为是某种命运安排。\n而且巧合的是，这张《浮躁》与《是名王菲》一样，张亚东都在创作当中扮演了重要的角色。\n王菲可以称得上是《神专》的作品那么多，为什么偏偏要分享这张三十年前的《浮躁》？\n因为我觉得《浮躁》的气质跟我们今天过日子的样子实在太像了。我们现在拥有的东西越来越多，能够打发时间的方式也越来越丰富，可有时候一天过完，心里还是空空的。\n王菲把这种心情写成「一切都好，只缺烦恼」，完全击中了现代人那寻常可见的心情与处境。\n这期神专，我们从新歌《嗯》听回 1996 年，一路上会聊聊她与窦唯、张亚东以及苏格兰乐团 Cocteau Twins 的音乐故事，也听听她如何把自己的音乐品味，一点一点地放进唱片里，成为她「最大胆、艺术上最连贯一致的作品」。\n从〈无常〉到〈野三坡〉，这一期我们会按照原本的曲序，完整听完《浮躁》的十首作品。\n如果你也隔了很久才重新听一遍《浮躁》，我很好奇，这一次你最喜欢的，还是当年的那首歌吗？\nㅤ\n✨ 歪波 · 支持计划：后台语音+私人音乐直播\n每月 10 元，支持《Vibration 歪波音室》继续做下去！\n为了表达感谢，我会不定期留给你一些生活、幕后语音，分享最近的生活、工作和一些没放进正片的想法。\n以及，每个月将会有 2-3 次私人的音乐直播【Vibration Club】，我会在直播中分享由我人工挑选的各种歌单（有时也会邀请你一起分享），陪你度过纯粹的音乐时光（直播也会有视频回放可以看和听）。\n感兴趣请👉点击链接\nㅤ\n🕕 本期内容06:23 在成为天后之前，王菲都在听什么？\n从北京到香港，从王靖雯到王菲\n邓丽君与王菲早年的演唱美学\n《重庆森林》里的阿菲，以及 The Cranberries 的〈Dreams〉\n16:29 1996 年，一张唱片是怎么被做出来的？\n香港的唱片工业、台湾的国语市场与北京摇滚乐的黄金年代\n当时的歌手能够拥有多少创作自由？\n十首作品，七首自己作曲，三首无词吟唱，一首纯音乐\n深度听歌：正式曲目\n19:05 无常、浮躁与想象\n从《黑梦》到《艳阳天》，窦唯的音乐世界\n用中国山水画的「散点透视」理解王菲的作曲方式\n「一切都好，只缺烦恼」，安稳生活里的无聊与躁动\n38:41 王菲与 Cocteau Twins\n从英国独立厂牌 4AD 认识 Dream Pop\nElizabeth Fraser 与王菲那些难以辨认的音节\n我们常用来形容王菲的「空灵」，究竟是什么样的声音？\n57:52 堕落、扫兴与末日，王菲在写什么？\n《堕落》里的陶醉、麻醉与自我放纵\n当欲望买下了想要的一切，为什么依然感到空虚？\n从《无常》到《野三坡》，专辑首尾的自然风景与无词吟唱\n《浮躁》为什么会成为一张神专？\n从北京的摇滚圈到台湾的唱片行，《浮躁》的文化意义\n三十年后，从《浮躁》重新回到《是名王菲》\nㅤ\n🎵 本期播放曲目开场与延伸试听\n王菲 - 嗯\n王菲 - 容易受伤的女人\nThe Cranberries - Dreams\n王菲 - 梦中人\n窦唯 - 艳阳天\n《浮躁》Track 01–03\n王菲 - 无常\n王菲 - 浮躁\n王菲 - 想象\n王菲与 Cocteau Twins\nCocteau Twins & Faye Wong - Serpentskirt\n《浮躁》Track 04–07\n王菲 - 分裂\n王菲 - 不安\n王菲 - 哪儿\n王菲 - 堕落\n延伸试听\nCocteau Twins - Touch Upon Touch\n《浮躁》Track 08–10\n王菲 - 扫兴\n王菲 - 末日\n王菲 - 野三坡\n片尾曲\n王菲 - 不无非\nㅤ\n📎 参考来源以及延伸阅读放超链接可能会有审核上的麻烦，请自行搜索\n莫沉 2017《媒介·现代性·粉丝：香港流行乐在中国内地的研究（1992–2015）》\n周倩漪 1998《从王菲到菲迷：流行音乐偶像崇拜中性别主体的搏成》\nAnthony Fung & Michael Curtin（2002）- The Anomalies of Being Faye (Wong): Gender Politics in Chinese Popular Music.\n《北京青年周刊》（2002）《谈音乐感情男人，王菲：从来不觉得自己“酷”》\n黄志华（1996）《说王菲《浮躁》（3）》，香港《成报》\nMichael Hong（2023）- Please Myself / Decadent Sound of Faye / Di-Dar / Fuzao\n张铁志（2026）-〈王菲生涯中最实验性的专辑：三十年后重听《浮躁》〉\nㅤ\n💻 Staff主播、声音剪辑制作、文案：拾壹\nㅤ\n📎 节目介绍「Vibration 歪波音室」是一档以爱好者的视角分享音乐的播客节目，希望能让你进入更丰富有趣的音乐世界。\n🎯 商务、媒体合作｜添加微信 relic_ice，请备注来意\n📬 如果有任何问题或反馈，欢迎留言或来信至 relicice@gmail.com",
+      "publishedAt": "2026-12-20T21:30:00+00:00",
+      "rssUrl": "https://s2.proxy.wavpub.com/vibration.xml",
+      "coverImageUrl": "https://media-one.wavpub.com/covers/ac342332-acdc-45df-bb31-916a5ed01a91/ep-3024eeb8633a1c86.png",
+      "coverText": "Vi",
+      "coverBg": "bg-[#18181B]",
+      "coverTextColor": "text-amber-50",
+      "whyRecommended": "适合想重听《浮躁》的人,按原曲序完整听完十首,并串起窦唯、张亚东与CocteauTwins的音乐故。",
+      "viewpoints": [
+        "按原曲序完整听完《浮躁》十首作品",
+        "聊王菲与窦唯、张亚东及Cocteau Twins的故事",
+        "从新歌《嗯》听回1996年,谈专辑文化意义"
+      ],
+      "goldenQuotes": [
+        {
+          "quote": "从〈无常〉到〈野三坡〉，这一期我们会按照原本的曲序，完整听完《浮躁》的十首作品。",
+          "source": "来自本期 shownote",
+          "source_note": "来自本期 shownote"
+        }
+      ],
+      "triageTag": "☕有空再听｜《浮躁》十首逐曲精讲",
+      "href": "cf94b713-8fb1-4ded-9082-6768cfca1593",
+      "scenario": "",
+      "whyRecommend": "适合想重听《浮躁》的人,按原曲序完整听完十首,并串起窦唯、张亚东与CocteauTwins的音乐故。",
+      "goldenQuote": "从〈无常〉到〈野三坡〉，这一期我们会按照原本的曲序，完整听完《浮躁》的十首作品。",
+      "topicTag": "☕有空再听｜《浮躁》十首逐曲精讲"
+    }
+  ],
   "synthesis": null
 };

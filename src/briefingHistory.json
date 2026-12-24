@@ -1,5 +1,19 @@
 [
   {
+    "episodeId": "828bcc52-5523-4473-81b9-b35074967be7",
+    "podcastName": "硅谷101",
+    "episodeTitle": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+    "generatedAt": "2026-12-24T09:18:23.933053+08:00",
+    "fingerprint": "828bcc52-5523-4473-81b9-b35074967be7"
+  },
+  {
+    "episodeId": "cf94b713-8fb1-4ded-9082-6768cfca1593",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
+    "generatedAt": "2026-12-24T09:18:23.933053+08:00",
+    "fingerprint": "cf94b713-8fb1-4ded-9082-6768cfca1593"
+  },
+  {
     "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP76: 脱光了都是和弦状态机：零独奏手速实弹和弦情绪，再看两千年十二平均律Bug史",
@@ -194,19 +208,5 @@
     "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
     "generatedAt": "2026-12-03T00:41:34.863761+08:00",
     "fingerprint": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
-  },
-  {
-    "episodeId": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP73: 弗洛伊德：给盖世太保写五星好评，脑科学反转，和利用潜意识发动的香蕉政变",
-    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
-    "fingerprint": "1d15ceee-1e0e-56d8-b1e0-639a8ba8c589"
-  },
-  {
-    "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
-    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
-    "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
   }
 ]
