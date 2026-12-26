@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315",
+    "podcastName": "What's Next｜科技早知道",
+    "episodeTitle": "当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40",
+    "generatedAt": "2026-12-26T09:01:15.948137+08:00",
+    "fingerprint": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+  },
+  {
     "episodeId": "828bcc52-5523-4473-81b9-b35074967be7",
     "podcastName": "硅谷101",
     "episodeTitle": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
@@ -201,12 +208,5 @@
     "episodeTitle": "11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！",
     "generatedAt": "2026-12-04T04:57:51.802559+08:00",
     "fingerprint": "27157990-ab84-4b1b-b9d7-541acf1a38bc"
-  },
-  {
-    "episodeId": "d7fb0d26-b036-4b72-89db-cbe5babc3e57",
-    "podcastName": "硅谷101",
-    "episodeTitle": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
-    "generatedAt": "2026-12-03T00:41:34.863761+08:00",
-    "fingerprint": "d7fb0d26-b036-4b72-89db-cbe5babc3e57"
   }
 ]
