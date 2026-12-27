@@ -1,5 +1,102 @@
 [
   {
+    "generatedAt": "2026-12-27T08:31:30.150735+08:00",
+    "title": "AI作曲能真正掌握乐理吗？",
+    "domainTag": "AI与音乐创作",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "Vibration 歪波音室"
+    ],
+    "episodeIds": [
+      "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824",
+      "da0f91f2-4b21-5fe7-8e47-90796a898034"
+    ],
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "AI靠统计共现与扩散速度场，无显式乐理状态机，卡在分轨串音、",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "爵士即兴是乐手围绕主题的实时对话与回应，这种互动难以被算法复",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:1eba6cb174e852cbfb7479699da8c7fa7e990874d4d2ec4bc370c6b33637464a",
+    "createdAt": "2026-12-27T08:31:30.150735+08:00",
+    "updatedAt": "2026-12-27T08:31:30.150735+08:00"
+  },
+  {
+    "generatedAt": "2026-12-27T08:31:30.150735+08:00",
+    "title": "AI生成音乐，听众还能分辨真假吗？",
+    "domainTag": "AI与音乐产业",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "Vibration 歪波音室"
+    ],
+    "episodeIds": [
+      "cf94b713-8fb1-4ded-9082-6768cfca1593",
+      "da0f91f2-4b21-5fe7-8e47-90796a898034"
+    ],
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "FAD、KL等评测指标全是乐盲，波形取证与声码器指纹成新防线",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "王菲《浮躁》的不可复制性来自人声质感与时代语境",
+        "episodeId": "cf94b713-8fb1-4ded-9082-6768cfca1593"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:adc9b0de9a11c05c7dea9597902424d9f5d021005985f9bf9f00d1fe7dbe8f79",
+    "createdAt": "2026-12-27T08:31:30.150735+08:00",
+    "updatedAt": "2026-12-27T08:31:30.150735+08:00"
+  },
+  {
+    "generatedAt": "2026-12-27T08:31:30.150735+08:00",
+    "title": "听爵士乐，到底在听什么？",
+    "domainTag": "音乐欣赏与乐理",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "Vibration 歪波音室"
+    ],
+    "episodeIds": [
+      "186504cc-a59f-571e-a7c2-19bfc86612f7",
+      "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+    ],
+    "consensus": [
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "听爵士乐像听别人开会，乐手围绕主题轮流发言、彼此回应",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "旋律只是外衣，和弦进行才是歌曲共同的骨骼底盘",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "听爵士像听别人开会，乐手围绕主题轮流发言彼此回应",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "和弦进行是骨骼底盘，旋律只是穿在外头的花衣裳",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:0cdacbddeccf2d98cca8558fcb305b80022a843ff25001c685061bf5a17d485b",
+    "createdAt": "2026-12-20T07:48:21.604344+08:00",
+    "updatedAt": "2026-12-27T08:31:30.150735+08:00"
+  },
+  {
     "generatedAt": "2026-12-23T09:13:16.095795+08:00",
     "title": "AI做数学证明，离真正可靠还有多远？",
     "domainTag": "AI与数学推理",
@@ -180,35 +277,6 @@
     ],
     "divergence": [],
     "fingerprint": "v1:530f7fcfa7aa21850a30c5d5a9942e270f34387613cbbb6efe879adfb4754194",
-    "createdAt": "2026-12-20T07:48:21.604344+08:00",
-    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
-  },
-  {
-    "generatedAt": "2026-12-20T07:48:21.604344+08:00",
-    "title": "听爵士乐，到底在听什么？",
-    "domainTag": "音乐欣赏与乐理",
-    "podcasts": [
-      "Peril Crosser 渡厄",
-      "Vibration 歪波音室"
-    ],
-    "episodeIds": [
-      "186504cc-a59f-571e-a7c2-19bfc86612f7",
-      "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
-    ],
-    "consensus": [
-      {
-        "podcast": "Vibration 歪波音室",
-        "point": "听爵士乐像听别人开会，乐手围绕主题轮流发言、彼此回应",
-        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
-      },
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "旋律只是外衣，和弦进行才是歌曲共同的骨骼底盘",
-        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:0cdacbddeccf2d98cca8558fcb305b80022a843ff25001c685061bf5a17d485b",
     "createdAt": "2026-12-20T07:48:21.604344+08:00",
     "updatedAt": "2026-12-20T07:48:21.604344+08:00"
   },
@@ -872,63 +940,5 @@
     "fingerprint": "v1:6dd355194f681754b0948fe3a16a8e63d94bda85539b88b3e64f0187fa17122d",
     "createdAt": "2026-11-28T11:11:41.023732+08:00",
     "updatedAt": "2026-11-28T11:11:41.023732+08:00"
-  },
-  {
-    "generatedAt": "2026-11-27T11:34:34.190342+08:00",
-    "title": "韩国美妆出海，中国品牌能复制吗？",
-    "domainTag": "消费品牌与出海",
-    "podcasts": [
-      "Vibration 歪波音室",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7",
-      "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
-    ],
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "韩妆靠上下游全产业链组团出海，ODM与分销协同",
-        "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
-      },
-      {
-        "podcast": "Vibration 歪波音室",
-        "point": "音乐与艺人作为文化产品同样依赖制作与传播体系",
-        "episodeId": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:8a6fe711a1b82a408a3e57324443974279b0e79cf19589b838d5e76c4e243fe0",
-    "createdAt": "2026-11-27T11:34:34.190342+08:00",
-    "updatedAt": "2026-11-27T11:34:34.190342+08:00"
-  },
-  {
-    "generatedAt": "2026-11-25T12:03:46.856886+08:00",
-    "title": "AI研发AI，算力需求会减少还是暴增？",
-    "domainTag": "AI研发与算力经济",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "34b5fd41-4431-485c-98e6-c8a7008b2d62",
-      "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-    ],
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "AI参与研发可提升效率，但大规模并行实验可能消耗更多算力",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-      },
-      {
-        "podcast": "硅谷101",
-        "point": "算力是AI基建核心开支，融资能否撑到收入兑现是关键",
-        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:1cde2d87f26263bc3189a0c45f1444e4b89897716661250577806b445500df3c",
-    "createdAt": "2026-11-25T12:03:46.856886+08:00",
-    "updatedAt": "2026-11-25T12:03:46.856886+08:00"
   }
 ]

@@ -1,5 +1,72 @@
 [
   {
+    "title": "AI作曲能真正掌握乐理吗？",
+    "domainTag": "AI与音乐创作",
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "AI靠统计共现与扩散速度场，无显式乐理状态机，卡在分轨串音、",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "爵士即兴是乐手围绕主题的实时对话与回应，这种互动难以被算法复",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-27T08:31:30.150735+08:00",
+    "updatedAt": "2026-12-27T08:31:30.150735+08:00"
+  },
+  {
+    "title": "AI生成音乐，听众还能分辨真假吗？",
+    "domainTag": "AI与音乐产业",
+    "consensus": [
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "FAD、KL等评测指标全是乐盲，波形取证与声码器指纹成新防线",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "王菲《浮躁》的不可复制性来自人声质感与时代语境",
+        "episodeId": "cf94b713-8fb1-4ded-9082-6768cfca1593"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-27T08:31:30.150735+08:00",
+    "updatedAt": "2026-12-27T08:31:30.150735+08:00"
+  },
+  {
+    "title": "听爵士乐，到底在听什么？",
+    "domainTag": "音乐欣赏与乐理",
+    "consensus": [
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "听爵士乐像听别人开会，乐手围绕主题轮流发言、彼此回应",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "旋律只是外衣，和弦进行才是歌曲共同的骨骼底盘",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      },
+      {
+        "podcast": "Vibration 歪波音室",
+        "point": "听爵士像听别人开会，乐手围绕主题轮流发言彼此回应",
+        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "和弦进行是骨骼底盘，旋律只是穿在外头的花衣裳",
+        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-20T07:48:21.604344+08:00",
+    "updatedAt": "2026-12-27T08:31:30.150735+08:00"
+  },
+  {
     "title": "AI做数学证明，离真正可靠还有多远？",
     "domainTag": "AI与数学推理",
     "consensus": [
@@ -102,25 +169,6 @@
     ],
     "divergence": [],
     "createdAt": "2026-12-12T18:57:10.853230+08:00",
-    "updatedAt": "2026-12-20T07:48:21.604344+08:00"
-  },
-  {
-    "title": "听爵士乐，到底在听什么？",
-    "domainTag": "音乐欣赏与乐理",
-    "consensus": [
-      {
-        "podcast": "Vibration 歪波音室",
-        "point": "听爵士乐像听别人开会，乐手围绕主题轮流发言、彼此回应",
-        "episodeId": "d72acf9a-ac46-40e1-a5f7-9cbfe4f3d824"
-      },
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "旋律只是外衣，和弦进行才是歌曲共同的骨骼底盘",
-        "episodeId": "186504cc-a59f-571e-a7c2-19bfc86612f7"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-12-20T07:48:21.604344+08:00",
     "updatedAt": "2026-12-20T07:48:21.604344+08:00"
   },
   {
