@@ -1,5 +1,45 @@
 [
   {
+    "title": "通用模型会吃掉垂直模型吗？",
+    "domainTag": "AI模型与产业格局",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "算力约束下开源想无限逼近闭源前沿越来越难",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "开源或成对抗智能垄断的底牌，但差距仍在拉大",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "语言模型正在吃掉一切，世界模型只是副产品",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "开源模型跨过可用门槛，正进入企业生产环境",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      }
+    ],
+    "divergence": [
+      {
+        "podcast": "硅谷101",
+        "point": "语言模型正在吃掉一切，垂直模型和专业软件可能失去存在必要",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "开源生态仍靠小尺寸、差异化赛道与垂直数据know-how立足",
+        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
+      }
+    ],
+    "createdAt": "2026-12-21T08:19:55.903596+08:00",
+    "updatedAt": "2026-12-28T08:52:10.827662+08:00"
+  },
+  {
     "title": "AI作曲能真正掌握乐理吗？",
     "domainTag": "AI与音乐创作",
     "consensus": [
@@ -122,25 +162,6 @@
     "divergence": [],
     "createdAt": "2026-12-22T10:37:17.389082+08:00",
     "updatedAt": "2026-12-22T10:37:17.389082+08:00"
-  },
-  {
-    "title": "通用模型会吃掉垂直模型吗？",
-    "domainTag": "AI模型与产业格局",
-    "consensus": [],
-    "divergence": [
-      {
-        "podcast": "硅谷101",
-        "point": "语言模型正在吃掉一切，垂直模型和专业软件可能失去存在必要",
-        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "开源生态仍靠小尺寸、差异化赛道与垂直数据know-how立足",
-        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
-      }
-    ],
-    "createdAt": "2026-12-21T08:19:55.903596+08:00",
-    "updatedAt": "2026-12-21T08:19:55.903596+08:00"
   },
   {
     "title": "AI攻破RSA传言，普通人该恐慌吗？",
@@ -640,43 +661,5 @@
     "divergence": [],
     "createdAt": "2026-11-28T11:11:41.023732+08:00",
     "updatedAt": "2026-11-28T11:11:41.023732+08:00"
-  },
-  {
-    "title": "韩国美妆出海，中国品牌能复制吗？",
-    "domainTag": "消费品牌与出海",
-    "consensus": [
-      {
-        "podcast": "硅谷101",
-        "point": "韩妆靠上下游全产业链组团出海，ODM与分销协同",
-        "episodeId": "9753c5f7-03dd-4cfa-8d4a-40531f7c4b79"
-      },
-      {
-        "podcast": "Vibration 歪波音室",
-        "point": "音乐与艺人作为文化产品同样依赖制作与传播体系",
-        "episodeId": "594b3c72-56e0-4504-a5c1-4b01e4e1e0d7"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-27T11:34:34.190342+08:00",
-    "updatedAt": "2026-11-27T11:34:34.190342+08:00"
-  },
-  {
-    "title": "AI研发AI，算力需求会减少还是暴增？",
-    "domainTag": "AI研发与算力经济",
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "AI参与研发可提升效率，但大规模并行实验可能消耗更多算力",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-      },
-      {
-        "podcast": "硅谷101",
-        "point": "算力是AI基建核心开支，融资能否撑到收入兑现是关键",
-        "episodeId": "34b5fd41-4431-485c-98e6-c8a7008b2d62"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-11-25T12:03:46.856886+08:00",
-    "updatedAt": "2026-11-25T12:03:46.856886+08:00"
   }
 ]

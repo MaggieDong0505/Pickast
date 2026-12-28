@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "0f71b260-5ffd-4ae6-adde-44d571794a9c",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
+    "generatedAt": "2026-12-28T08:52:10.827662+08:00",
+    "fingerprint": "0f71b260-5ffd-4ae6-adde-44d571794a9c"
+  },
+  {
     "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP77: 潜空间里没有乐理状态机：AI到底怎么学乐理，又卡在哪些控制难题",
@@ -201,12 +208,5 @@
     "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
     "generatedAt": "2026-12-04T04:57:51.802559+08:00",
     "fingerprint": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
-  },
-  {
-    "episodeId": "39847cb5-17e0-46ee-a556-99847c8d439d",
-    "podcastName": "啊！是猫咪呀",
-    "episodeTitle": "S6.E4 开始总是分分钟都妙不可言，然后呢？",
-    "generatedAt": "2026-12-04T04:57:51.802559+08:00",
-    "fingerprint": "39847cb5-17e0-46ee-a556-99847c8d439d"
   }
 ]
