@@ -1,5 +1,44 @@
 [
   {
+    "generatedAt": "2026-12-30T09:49:25.347125+08:00",
+    "title": "AI工具能替代跨境卖家的核心能力吗？",
+    "domainTag": "跨境电商与AI应用",
+    "podcasts": [
+      "What's Next｜科技早知道",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "828bcc52-5523-4473-81b9-b35074967be7",
+      "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+    ],
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI能替代初级美工、剪辑与运营助理，但替代不了洞察各国需求与",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡，需学会与它共处",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "货源地仓与AI压低物流运营门槛，一人可操盘10店4800万",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:032c6890febb40480a47e77abc3a135a761546129df1450030f20392a5a61e51",
+    "createdAt": "2026-12-22T10:37:17.389082+08:00",
+    "updatedAt": "2026-12-30T09:49:25.347125+08:00"
+  },
+  {
     "generatedAt": "2026-12-28T08:52:10.827662+08:00",
     "title": "通用模型会吃掉垂直模型吗？",
     "domainTag": "AI模型与产业格局",
@@ -164,35 +203,6 @@
     "fingerprint": "v1:04a802e842ed2a9e6df22599f485e4b81f7b0bd190a2370f304ff57beaecf644",
     "createdAt": "2026-12-23T09:13:16.095795+08:00",
     "updatedAt": "2026-12-23T09:13:16.095795+08:00"
-  },
-  {
-    "generatedAt": "2026-12-22T10:37:17.389082+08:00",
-    "title": "AI工具能替代跨境卖家的核心能力吗？",
-    "domainTag": "跨境电商与AI应用",
-    "podcasts": [
-      "What's Next｜科技早知道",
-      "硅谷101"
-    ],
-    "episodeIds": [
-      "828bcc52-5523-4473-81b9-b35074967be7",
-      "be9eeab7-577f-4e09-ace0-f8bb7b894315"
-    ],
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "AI能替代初级美工、剪辑与运营助理，但替代不了洞察各国需求与",
-        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
-      },
-      {
-        "podcast": "硅谷101",
-        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡，需学会与它共处",
-        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:032c6890febb40480a47e77abc3a135a761546129df1450030f20392a5a61e51",
-    "createdAt": "2026-12-22T10:37:17.389082+08:00",
-    "updatedAt": "2026-12-22T10:37:17.389082+08:00"
   },
   {
     "generatedAt": "2026-12-22T10:37:17.389082+08:00",

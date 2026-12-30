@@ -1,5 +1,34 @@
 [
   {
+    "title": "AI工具能替代跨境卖家的核心能力吗？",
+    "domainTag": "跨境电商与AI应用",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "AI能替代初级美工、剪辑与运营助理，但替代不了洞察各国需求与",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡，需学会与它共处",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "货源地仓与AI压低物流运营门槛，一人可操盘10店4800万",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2026-12-22T10:37:17.389082+08:00",
+    "updatedAt": "2026-12-30T09:49:25.347125+08:00"
+  },
+  {
     "title": "通用模型会吃掉垂直模型吗？",
     "domainTag": "AI模型与产业格局",
     "consensus": [
@@ -12,16 +41,6 @@
         "podcast": "硅谷101",
         "point": "开源或成对抗智能垄断的底牌，但差距仍在拉大",
         "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
-      },
-      {
-        "podcast": "硅谷101",
-        "point": "语言模型正在吃掉一切，世界模型只是副产品",
-        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "开源模型跨过可用门槛，正进入企业生产环境",
-        "episodeId": "200d4e47-1acc-491a-bcb9-e6717056bf7f"
       }
     ],
     "divergence": [
@@ -124,25 +143,6 @@
     "divergence": [],
     "createdAt": "2026-12-23T09:13:16.095795+08:00",
     "updatedAt": "2026-12-23T09:13:16.095795+08:00"
-  },
-  {
-    "title": "AI工具能替代跨境卖家的核心能力吗？",
-    "domainTag": "跨境电商与AI应用",
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "AI能替代初级美工、剪辑与运营助理，但替代不了洞察各国需求与",
-        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
-      },
-      {
-        "podcast": "硅谷101",
-        "point": "AI能力指数跃迁但人的理解与部署仍在缓慢爬坡，需学会与它共处",
-        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
-      }
-    ],
-    "divergence": [],
-    "createdAt": "2026-12-22T10:37:17.389082+08:00",
-    "updatedAt": "2026-12-22T10:37:17.389082+08:00"
   },
   {
     "title": "和弦进行才是流行金曲的隐藏骨架吗？",

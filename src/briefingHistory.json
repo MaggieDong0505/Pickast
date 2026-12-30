@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP77: 潜空间里没有乐理状态机：AI到底怎么学乐理，又卡在哪些控制难题",
+    "generatedAt": "2026-12-30T09:49:25.347125+08:00",
+    "fingerprint": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+  },
+  {
     "episodeId": "0f71b260-5ffd-4ae6-adde-44d571794a9c",
     "podcastName": "Vibration 歪波音室",
     "episodeTitle": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
@@ -201,12 +208,5 @@
     "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
     "generatedAt": "2026-12-06T10:13:23.154014+08:00",
     "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
-  },
-  {
-    "episodeId": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1",
-    "podcastName": "硅谷101",
-    "episodeTitle": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
-    "generatedAt": "2026-12-04T04:57:51.802559+08:00",
-    "fingerprint": "9bea3e0f-8ae1-4832-a35a-cf4fd14608e1"
   }
 ]
