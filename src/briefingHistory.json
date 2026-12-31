@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "0f71b260-5ffd-4ae6-adde-44d571794a9c",
+    "podcastName": "Vibration 歪波音室",
+    "episodeTitle": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
+    "generatedAt": "2026-12-31T09:35:49.944898+08:00",
+    "fingerprint": "0f71b260-5ffd-4ae6-adde-44d571794a9c"
+  },
+  {
     "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034",
     "podcastName": "Peril Crosser 渡厄",
     "episodeTitle": "EP77: 潜空间里没有乐理状态机：AI到底怎么学乐理，又卡在哪些控制难题",
@@ -201,12 +208,5 @@
     "episodeTitle": "EP74: 当AI学会自己批自己的假条：多智能体编排踩坑录，五个土办法与三针防翻车预防针",
     "generatedAt": "2026-12-06T10:13:23.154014+08:00",
     "fingerprint": "c16cd17d-5c4f-55ad-9c62-c79191764424"
-  },
-  {
-    "episodeId": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0",
-    "podcastName": "What's Next｜科技早知道",
-    "episodeTitle": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
-    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
-    "fingerprint": "1e03a6d6-d1cb-479b-b671-5e97dc9289e0"
   }
 ]
