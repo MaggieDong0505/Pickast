@@ -1,5 +1,43 @@
 [
   {
+    "title": "AI能力指数跃迁，人的部署为何跟不上？",
+    "domainTag": "AI能力与人类适应",
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力呈指数跃迁，而人的理解与部署仍在缓慢爬坡",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "AI作曲七十年技术跃迁，但工业界仍卡在四大底层死穴",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2027-01-02T09:54:00.440068+08:00",
+    "updatedAt": "2027-01-02T09:54:00.440068+08:00"
+  },
+  {
+    "title": "技术把门槛拉平后，创作者最后拼什么？",
+    "domainTag": "创作与AI时代竞争力",
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "货源地仓与AI把卖货基础设施变便宜，但替代不了好产品",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "KataGo把棋力门槛压低五十倍，仍有人练习安静的自我观照",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      }
+    ],
+    "divergence": [],
+    "createdAt": "2027-01-02T09:54:00.440068+08:00",
+    "updatedAt": "2027-01-02T09:54:00.440068+08:00"
+  },
+  {
     "title": "AI工具能替代跨境卖家的核心能力吗？",
     "domainTag": "跨境电商与AI应用",
     "consensus": [

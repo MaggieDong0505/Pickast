@@ -1,5 +1,63 @@
 [
   {
+    "generatedAt": "2027-01-02T09:54:00.440068+08:00",
+    "title": "AI能力指数跃迁，人的部署为何跟不上？",
+    "domainTag": "AI能力与人类适应",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "硅谷101"
+    ],
+    "episodeIds": [
+      "828bcc52-5523-4473-81b9-b35074967be7",
+      "da0f91f2-4b21-5fe7-8e47-90796a898034"
+    ],
+    "consensus": [
+      {
+        "podcast": "硅谷101",
+        "point": "AI能力呈指数跃迁，而人的理解与部署仍在缓慢爬坡",
+        "episodeId": "828bcc52-5523-4473-81b9-b35074967be7"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "AI作曲七十年技术跃迁，但工业界仍卡在四大底层死穴",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:190886c95270ecd5f735120a67f55496486e3d1ae9d6f031a4bfd841366f54f8",
+    "createdAt": "2027-01-02T09:54:00.440068+08:00",
+    "updatedAt": "2027-01-02T09:54:00.440068+08:00"
+  },
+  {
+    "generatedAt": "2027-01-02T09:54:00.440068+08:00",
+    "title": "技术把门槛拉平后，创作者最后拼什么？",
+    "domainTag": "创作与AI时代竞争力",
+    "podcasts": [
+      "Peril Crosser 渡厄",
+      "What's Next｜科技早知道"
+    ],
+    "episodeIds": [
+      "be9eeab7-577f-4e09-ace0-f8bb7b894315",
+      "da0f91f2-4b21-5fe7-8e47-90796a898034"
+    ],
+    "consensus": [
+      {
+        "podcast": "What's Next｜科技早知道",
+        "point": "货源地仓与AI把卖货基础设施变便宜，但替代不了好产品",
+        "episodeId": "be9eeab7-577f-4e09-ace0-f8bb7b894315"
+      },
+      {
+        "podcast": "Peril Crosser 渡厄",
+        "point": "KataGo把棋力门槛压低五十倍，仍有人练习安静的自我观照",
+        "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+      }
+    ],
+    "divergence": [],
+    "fingerprint": "v1:34c2121eefc291824a29fb2e3a41bdfb33f8e5bb788ee2c15b3f00a1fe1da6f9",
+    "createdAt": "2027-01-02T09:54:00.440068+08:00",
+    "updatedAt": "2027-01-02T09:54:00.440068+08:00"
+  },
+  {
     "generatedAt": "2026-12-30T09:49:25.347125+08:00",
     "title": "AI工具能替代跨境卖家的核心能力吗？",
     "domainTag": "跨境电商与AI应用",
@@ -903,63 +961,5 @@
     "fingerprint": "v1:8892cf5f061c22724f9fc133fb99e78142cf5737599fdd4dff106bc4d6ab2bec",
     "createdAt": "2026-11-30T10:35:12.719938+08:00",
     "updatedAt": "2026-11-30T10:35:12.719938+08:00"
-  },
-  {
-    "generatedAt": "2026-11-28T11:11:41.023732+08:00",
-    "title": "AI参与科研，人类科学家的品味能被学会吗",
-    "domainTag": "AI与科研范式",
-    "podcasts": [
-      "Peril Crosser 渡厄",
-      "What's Next｜科技早知道"
-    ],
-    "episodeIds": [
-      "c11cceb2-07c2-4c2f-9124-95bd1187c7ec",
-      "e1df9736-9c99-5ca8-b170-6b44d92b345f"
-    ],
-    "consensus": [
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "科研品味若可描述和验证，AI也可能通过学习逐步获得",
-        "episodeId": "c11cceb2-07c2-4c2f-9124-95bd1187c7ec"
-      },
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "升华与创造的动力源于本能转化，人类心智结构有其独特性",
-        "episodeId": "e1df9736-9c99-5ca8-b170-6b44d92b345f"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:0f2a01a862f4466ee5fc5ac930bd411cd22d4e68e81e90bf990b00fbaea85b92",
-    "createdAt": "2026-11-28T11:11:41.023732+08:00",
-    "updatedAt": "2026-11-28T11:11:41.023732+08:00"
-  },
-  {
-    "generatedAt": "2026-11-28T11:11:41.023732+08:00",
-    "title": "文明越进步，人为什么反而越焦虑？",
-    "domainTag": "现代性与心理困境",
-    "podcasts": [
-      "Peril Crosser 渡厄",
-      "What's Next｜科技早知道"
-    ],
-    "episodeIds": [
-      "a2f80cf4-a36c-4650-9801-56e2049fdc08",
-      "d2034bb1-ab37-5166-bda1-b748bbeec89e"
-    ],
-    "consensus": [
-      {
-        "podcast": "Peril Crosser 渡厄",
-        "point": "文明是用本能自由换物理安全的交易，压抑的能量倒灌回体内",
-        "episodeId": "d2034bb1-ab37-5166-bda1-b748bbeec89e"
-      },
-      {
-        "podcast": "What's Next｜科技早知道",
-        "point": "技术进步并不保证利润和幸福集中，预期落差带来普遍焦虑",
-        "episodeId": "a2f80cf4-a36c-4650-9801-56e2049fdc08"
-      }
-    ],
-    "divergence": [],
-    "fingerprint": "v1:6dd355194f681754b0948fe3a16a8e63d94bda85539b88b3e64f0187fa17122d",
-    "createdAt": "2026-11-28T11:11:41.023732+08:00",
-    "updatedAt": "2026-11-28T11:11:41.023732+08:00"
   }
 ]

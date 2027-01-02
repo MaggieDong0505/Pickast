@@ -1,5 +1,12 @@
 [
   {
+    "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP77: 潜空间里没有乐理状态机：AI到底怎么学乐理，又卡在哪些控制难题",
+    "generatedAt": "2027-01-02T09:54:00.440068+08:00",
+    "fingerprint": "da0f91f2-4b21-5fe7-8e47-90796a898034"
+  },
+  {
     "episodeId": "0f71b260-5ffd-4ae6-adde-44d571794a9c",
     "podcastName": "Vibration 歪波音室",
     "episodeTitle": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
@@ -201,12 +208,5 @@
     "episodeTitle": "S6.E4 开始总是分分钟都妙不可言，然后呢？",
     "generatedAt": "2026-12-07T10:24:50.093877+08:00",
     "fingerprint": "39847cb5-17e0-46ee-a556-99847c8d439d"
-  },
-  {
-    "episodeId": "c16cd17d-5c4f-55ad-9c62-c79191764424",
-    "podcastName": "Peril Crosser 渡厄",
-    "episodeTitle": "EP74: 当AI学会自己批自己的假条：多智能体编排踩坑录，五个土办法与三针防翻车预防针",
-    "generatedAt": "2026-12-06T10:13:23.154014+08:00",
-    "fingerprint": "c16cd17d-5c4f-55ad-9c62-c79191764424"
   }
 ]

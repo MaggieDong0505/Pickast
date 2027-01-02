@@ -8,49 +8,49 @@
 import { BriefingCardData } from './types';
 
 export const initialData: BriefingCardData = {
-  "dateStr": "2026.12.31",
-  "chinaDateStr": "星期四 / THURSDAY",
+  "dateStr": "2027.01.02",
+  "chinaDateStr": "星期六 / SATURDAY",
   "title": "今天最值得听 • TODAY'S VOICE",
   "issueNo": "精选 1 条",
   "mainEpisode": {
-    "episodeId": "0f71b260-5ffd-4ae6-adde-44d571794a9c",
-    "podcastName": "Vibration 歪波音室",
-    "episodeTitle": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
-    "description": "当月新发音乐作品的精选分享，分为「华语」与「外语」两个部分，希望你能从中遇到喜欢的新鲜有趣的音乐。\n也欢迎你在评论区分享本月听到最好的新歌，一起查漏补缺，多多益善，不再歌荒！\n希望你会喜欢 :)\n👇配套歌单，点击超链接收藏\n网易云音乐、Spotify、Apple Music\nㅤ\n✨ 歪波 · 支持计划：后台语音+私人音乐直播\n每月 10 元，支持《Vibration 歪波音室》继续做下去！\n为了表达感谢，我会留给你一些生活、幕后语音。尽量维持每月 2-4 条后台语音，分享最近的生活、工作和一些没放进正片的想法。以及，每个月将会有 2-3 次私人的音乐直播【Vibration Club】，我会在直播中分享由我人工挑选的各种歌单（有时也会邀请你一起分享），陪你度过纯粹的音乐时光（直播也会有视频回放可以看和听）。感兴趣请👉点击链接 ㅤ\n🕕 时间轴与歌曲列表\n00:00 【歪波 · 轻型支持计划】& 私人音乐直播 Vibration Club 介绍\n（音乐人 - 专辑名 - 歌曲名）\n华语新歌\n02:24 A-LIN「你」《海洋》07:53 徐佳莹「声音的隐喻」《拔腿就跑》12:45 表情银行MimikBanka「100隻甲虫的家」《妈妈，女儿，镜子》17:55 FLOOD芙拉得「四肢，脑袋」《万千花蕊》21:52 徐喷以烟「REALITY」《I’m slow》28:07 畫室 The WLTZ「说话剧场(Scenes of Words)」《夜的时候》33:25 李丁丁「爱·欲·巫(Love · Lust · Spirit) 」《Abobo》38:27 王霓娜Nina「霓」《遮丑》43:52 林昱君「WHERE THE WILD THINGS GO」《人鱼》海外新歌\n50:05 Slayyyter - wor$t man in america - i think he's got a girl54:52 Yogee New Waves - HALLELUJAH - GUM1:00:24 Loco - EASY THOUGHTS - Sanpellegrino1:04:28 TAEYEON - Unspecial - The 4th Album - Taxi1:09:19 Ghost Funk Orchestra - Yours In The Ranks Of Death - A Hell Below1:13:46 SAULT - UNTITLED (Courage) - Courage1:21:28 Hammock - A Moonrise Was the Second Coming - A Moonrise Was the Second Coming1:28:14 Code Kunst - Prankstar - Eyes1:32:41 结尾 & deca joins「SPACED [01]」《Bedroom Reprised pt.1》\nㅤ\n🕺 Staff\n主播、声音剪辑制作、信息整合：拾壹ㅤ\n📎 节目介绍「Vibration 歪波音室」是一档以爱好者的视角分享音乐的播客节目，希望能让你进入更丰富有趣的音乐世界。欢迎大家到微博还有小红书关注我的账号，除了节目资讯之外，我也会在上面分享更多音乐和我的生活～\n🎯 商务、媒体合作：添加微信 relic_ice，请备注来意📬 如果有任何问题或反馈，欢迎评论留言或发电子邮件至：relicice@gmail.com",
-    "publishedAt": "2026-12-27T21:30:00+00:00",
-    "rssUrl": "https://s2.proxy.wavpub.com/vibration.xml",
-    "coverImageUrl": "https://media-one.wavpub.com/covers/ac342332-acdc-45df-bb31-916a5ed01a91/ep-2a3fa43163909a9a.png",
-    "coverText": "Vi",
+    "episodeId": "da0f91f2-4b21-5fe7-8e47-90796a898034",
+    "podcastName": "Peril Crosser 渡厄",
+    "episodeTitle": "EP77: 潜空间里没有乐理状态机：AI到底怎么学乐理，又卡在哪些控制难题",
+    "description": "聊完乐理状态机，这期把音量调低，直接翻开技术与产业底牌，系统盘清AI作曲从1957年走到2026年年底的完整技术链条，以及它至今未能绕过的工程边界。没有空洞的末日渲染，也不做泛泛而谈的情绪吐槽，咱们把技术史，乐理抽象难题，流媒体波形取证，AI短剧泡沫，以及摄影术和围棋史放在同一张桌面上仔细对照。\n\n本期提及应用：Keydex Piano Trainer（已上架App Store）\n上期节目里正在排队的自研练琴小应用Keydex，目前已在苹果App Store正式上架（支持iOS 17及以上系统），零广告，零账号，纯本地离线，支持USB或蓝牙MIDI键盘直连以及麦克风拾音。除了基础音阶，和弦与五线谱练习外，现已上线双手配合练习模块，帮助初学者把左手柱式和弦打底与右手音阶游走练成肌肉记忆；后续的听音训练功能（训练耳朵过滤旋律抓调式，低音根音与和弦进行情绪走向）也在持续打磨推进中。免费下载体验，进阶功能采用一次性买断制，无按月订阅。\n\nApp Store：https://apps.apple.com/cn/app/keydex-piano-trainer/id6843662064\n产品主页：https://perilcrosser.com/keydex/\n\n本期主要内容包括：\n\nAI音乐七十年技术跃迁：从1957年把福克斯对位法写进计算机的依利亚克组曲，到2018年音乐变换器用错位偏斜重排把相对自注意力显存压回线性，再到2020年OpenAI Jukebox九小时渲染一分钟的蛮力时代，以及2023年MusicGen离散残差编解码器撞上的三大南墙，看懂2026年一维连续波形自编码器，流匹配速度场与双脑架构如何实现万倍提速\n技术深水区：AI怎么抽象与控制乐理：揭开Transformer统计共现与扩散速度场无显式状态机的真相，拆解十二维音级色度，CLAP时间池化缺陷，音频控制网络与区间重绘，并直击工业界至今卡壳的四大底层死穴——非线性烘焙导致的分轨串音与相位抵消，四四拍流行模式坍塌，多尺度频谱均方误差导致的瞬态涂抹与响度偏置，以及汉语普通话四声倒字难题\n评测撒谎，波形取证与AI短剧对照：拆穿FAD，KL与CLAP指标为何全是乐盲，看看2026年底Suno v6与Studio 2.0，Udio封闭和解，ACE-Step 1.5 XL开源，Google Lyria与MiniMax 3.0的真实格局；深挖Deezer四到二十千赫兹声码器指纹检测，SynthID水印与Pro-Rata大锅饭分账之争，并横向对照98.7%亏损却因广电16号令凡播必审与活人感反转的2026 AI短剧潮\n一八三九照相机与后AlphaGo十年：考证达盖尔银版摄影术与锡管颜料如何联手解放出印象派，以及KataGo把棋力门槛压低五十倍之后，为什么依然有无数孩子和成人在木头棋盘前练习安静的自我观照\n\nBackground music from YouTube Audio Library.",
+    "publishedAt": "2026-12-26T04:11:00+00:00",
+    "rssUrl": "https://perilcrosser.com/feed/podcast/",
+    "coverImageUrl": "https://zh.perilcrosser.com/images/Peril_Crosser_Du_E_3000x3000.jpg",
+    "coverText": "Pe",
     "coverBg": "bg-[#18181B]",
     "coverTextColor": "text-amber-50",
-    "whyRecommended": "适合年末想找新歌的听众,华语与海外新歌分两段精选,一次补齐歌单。",
+    "whyRecommended": "适合想搞懂AI作曲技术底牌与产业边界的听众,一期把七十年技术史和四大工程死穴讲透。",
     "viewpoints": [
-      "当月新发音乐作品精选分享",
-      "分为华语与外语两个部分",
-      "附网易云、Spotify、Apple Music歌单"
+      "梳理AI作曲从1957年依利亚克组曲到2026年的技术链条",
+      "拆解Transformer与扩散模型为何没有显式乐理状态机",
+      "直击分轨串音、模式坍塌、瞬态涂抹与四声倒字四大死穴"
     ],
     "goldenQuotes": [
       {
-        "quote": "当月新发音乐作品的精选分享，分为「华语」与「外语」两个部分",
+        "quote": "没有空洞的末日渲染，也不做泛泛而谈的情绪吐槽",
         "source": "来自本期 shownote",
         "source_note": "来自本期 shownote"
       },
       {
-        "quote": "希望你能从中遇到喜欢的新鲜有趣的音乐。",
+        "quote": "揭开Transformer统计共现与扩散速度场无显式状态机的真相",
         "source": "来自本期 shownote",
         "source_note": "来自本期 shownote"
       },
       {
-        "quote": "也欢迎你在评论区分享本月听到最好的新歌，一起查漏补缺，多多益善，不再歌荒！",
+        "quote": "评测撒谎，波形取证与AI短剧对照",
         "source": "来自本期 shownote",
         "source_note": "来自本期 shownote"
       }
     ],
-    "triageTag": "🚶边走边听｜年末华语与海外新歌精选",
-    "href": "0f71b260-5ffd-4ae6-adde-44d571794a9c",
-    "whyRecommend": "适合年末想找新歌的听众,华语与海外新歌分两段精选,一次补齐歌单。",
-    "goldenQuote": "当月新发音乐作品的精选分享，分为「华语」与「外语」两个部分",
-    "topicTag": "🚶边走边听｜年末华语与海外新歌精选"
+    "triageTag": "📖值得精听｜AI作曲七十年技术史与四大死",
+    "href": "https://zh.perilcrosser.com/episodes/ep77/",
+    "whyRecommend": "适合想搞懂AI作曲技术底牌与产业边界的听众,一期把七十年技术史和四大工程死穴讲透。",
+    "goldenQuote": "没有空洞的末日渲染，也不做泛泛而谈的情绪吐槽",
+    "topicTag": "📖值得精听｜AI作曲七十年技术史与四大死"
   },
   "backupEpisodes": [],
   "synthesis": null
